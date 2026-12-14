@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ChildFund Cambodia website
 
-## Getting Started
+This is the feedback-phase rebuild of the existing Next.js site. It uses selected content from `../resources/ChildFund Cambodia Website Rebuilding/Content for Website/` as local files. Sanity and its Studio have been removed from this checkout. The staff dashboard and database are a later phase.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`. Check the production build with `npm run build` and lint with `npm run lint`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Reimport client content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The generated content is committed under `app/data/client-content.json` and `public/content/`. To regenerate it from the supplied resources, install Python 3, Pillow, and Poppler (`pdftoppm` on PATH), then run:
 
-## Learn More
+```bash
+python scripts/import-client-content.py
+```
 
-To learn more about Next.js, take a look at the following resources:
+The importer extracts the eight Word stories, two annual reports, photos, team portraits and partner logos. It creates bounded WebP derivatives without source metadata. Consent files and the full resources folder stay outside `public/`. Two missing logos and the clean MoEYS crest are taken from the archived demo assets in `scripts/fallback-logos/`; confirm these with the client before launch.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Current feedback-phase scope
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Updated navigation, homepage, mission, vision, values, footer and contact channels.
+- Updated impact locations, theory of change, leadership team and partnerships.
+- Education and Child Protection pages, including the eight protection domains as text.
+- Eight new Stories of Change and FY2023–24/FY2024–25 annual reports.
+- Careers and volunteer/intern sections with honest empty states.
+- Old stories, media releases, office cards, history, disaster, health and COVID video sections removed from public display.
 
-## Deploy on Vercel
+The original repository is preserved in `../archive/pre-feedback/original-website.zip`. The public Sanity documents and story/media assets available at export time are in `../archive/pre-feedback/sanity-public/`. These archives are for review/handover and are not copied into the deployed site.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Content still needed before launch
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The supplied files contain English copy only. The requested full Khmer website needs reviewed translations and a Khmer-capable font. The client also needs to confirm the third annual report, replacement impact videos, FAQs, real opportunities, final leadership details, partner URLs/logos, Alliance figures, province coverage labels, education statistics, and contact/reporting destinations. Story publication dates and image captions need editorial review. The contact page currently offers direct email choices; a submission form will be connected during the backend phase.
+
+The site has not been deployed. Review selected public photos against the relevant consent records and approve the final copy before publishing.

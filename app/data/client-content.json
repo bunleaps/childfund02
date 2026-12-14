@@ -1,0 +1,968 @@
+{
+  "locale": "en",
+  "images": {
+    "home": {
+      "src": "/content/home-hero.webp",
+      "alt": "A child taking part in an inclusive learning activity",
+      "width": 1200,
+      "height": 1800
+    },
+    "mission": {
+      "src": "/content/our-mission.webp",
+      "alt": "A child and her father spending time together",
+      "width": 1800,
+      "height": 1200
+    },
+    "values": {
+      "src": "/content/our-values.webp",
+      "alt": "Two children learning together",
+      "width": 1800,
+      "height": 1200
+    },
+    "alliance": {
+      "src": "/content/our-alliance.webp",
+      "alt": "Two students walking together",
+      "width": 1800,
+      "height": 1200
+    },
+    "programmes": {
+      "src": "/content/our-programmes.webp",
+      "alt": "A child participating in an education programme",
+      "width": 1800,
+      "height": 1200
+    },
+    "logo": {
+      "src": "/content/logo-cambodia.webp",
+      "alt": "ChildFund Cambodia",
+      "width": 715,
+      "height": 188
+    }
+  },
+  "intro": [
+    "ChildFund Cambodia is the representative office of ChildFund Australia – an independent and non‐religious international development organization that works to reduce poverty for children in developing communities.",
+    "ChildFund Australia is a member of the ChildFund Alliance – a global network of organisations which assists almost 36 million children and their families in 66 countries. ChildFund Australia is a registered charity, a member of the Australian Council for International Development (ACFID), and an accredited agency of the Department of Foreign Affairs and Trade (DFAT) which manages the Australian Government’s overseas aid program.",
+    "ChildFund Cambodia began working in Cambodia in 2007 and works in partnership to create community and systems change which enables vulnerable children and young people, in all their diversity, to assert and realise their rights. Our works focus on child protection which builds resilience and community-based child protection mechanism, inclusive education and youth empowerment. ChildFund Cambodia is also working to strengthen the government’s policy frameworks to improve early grade reading performance through technology intervention and improved school governance. Our works also aim to promote child online safety to ensure that children are safe in all settings.",
+    "ChildFund Cambodia implements its programs in partnership with national civil society organizations, and in collaboration with relevant ministries and government departments."
+  ],
+  "values": [
+    {
+      "title": "Respect",
+      "items": [
+        "We champion the rights of children",
+        "We listen to and care about people",
+        "We recognize individuality",
+        "We include people with diverse ability and identities",
+        "We treat everybody with fairness and dignity"
+      ]
+    },
+    {
+      "title": "Integrity",
+      "items": [
+        "We are open, honest, transparent",
+        "We take responsibility for what we do",
+        "We address inappropriate behaviour",
+        "We seek to build genuine and authentic connections with people",
+        "We build relationship on trust and mutual understanding"
+      ]
+    },
+    {
+      "title": "Collaboration",
+      "items": [
+        "We work with children and as active participants in their own development",
+        "We committed to vulnerable people and community",
+        "We engage with the public and our supporters",
+        "We partner with organizations, governments and civil society to achieve shared aims",
+        "We cooperate as teams to maximize our expertise"
+      ]
+    },
+    {
+      "title": "Empowerment",
+      "items": [
+        "We enable children to play, learn and grow",
+        "We recognize and build the strengths of our people and organizational partners",
+        "We create an environment where everyone has a voice",
+        "We encourage diverse views and opinions",
+        "We build strong and reflective teams with a shared purpose",
+        "We challenge injustice and inequality"
+      ]
+    },
+    {
+      "title": "Change",
+      "items": [
+        "We are curious, courageous and not afraid to fail",
+        "We explore new ideas",
+        "We find ways to deal with uncertainty",
+        "We keep on improving and learning",
+        "We promote flexibility in thinking and working",
+        "We adapt to disruptive contexts"
+      ]
+    },
+    {
+      "title": "Excellence",
+      "items": [
+        "We are determined and deliberate about what we do",
+        "We challenge ourselves and embrace feedback",
+        "We deliver high quality",
+        "We strive for impact and measure results",
+        "We celebrate achievements together"
+      ]
+    }
+  ],
+  "education": [
+    "ChildFund Cambodia works to ensure that all children, especially girls, children with disabilities, and those from vulnerable and marginalized communities, have access to quality, inclusive, and equitable education. Recognizing that Cambodia continues to face significant learning challenges, including low literacy levels and barriers to educational access, ChildFund focuses on improving learning outcomes across Early Childhood Education, Primary, and Lower Secondary levels. According to the World Bank, 90% of Cambodian children aged 10 are unable to read and understand a simple text, while 56% of children with disabilities have never attended or completed primary school. Through its Ecological Approach and Child-Centred Resilience Framework, ChildFund addresses the interconnected factors that influence children's learning, including teacher capacity, school leadership, family engagement, social norms, and education policy.",
+    "Working in partnership with local NGOs, communities, civil society organizations, and the Ministry of Education, Youth and Sport (MoEYS), ChildFund strengthens teaching quality, school governance, education systems, and community participation to create sustainable improvements in education. Its programs have contributed to increased preschool and primary school enrolment, improved teacher competencies, more inclusive classroom practices, and stronger child development outcomes. By supporting children, families, schools, and communities together, ChildFund Cambodia helps build the foundation for lifelong learning, resilience, and opportunities that can break cycles of poverty and promote positive futures for all children."
+  ],
+  "protection": [
+    "I am safe.",
+    "Violence, abuse, exploitation and neglect continue to affect many children in Cambodia, undermining their safety, wellbeing and ability to thrive.",
+    "We work alongside communities, partners and governments to ensure children and young people thrive in safe and violence-free environments – at home, in school, online, and in the community.",
+    "Getting there means building layers of protection around every child: strong families, schools and services; communities that promote non-violent approaches; and protection systems that are responsive to the changing needs of children. It also means helping children understand their rights, have a say in decisions that affect them, and navigate an online and offline world that's growing more complex.",
+    "ChildFund child protection programming focuses on eight domains to support stronger child protection systems that are inclusive for all children across the continuum from prevention to response.",
+    "We are making a difference to children in Cambodia by investing in:",
+    "Stronger Child Protection Systems - Strengthening the social service workforce and institutional capacities of child protection stakeholders.",
+    "Stronger Communities and Families - Promoting community-led child protection mechanisms, positive parenting approaches and transforming harmful norms.",
+    "Confident, self-protective children - Building children and young people's skills to recognise risks, seek support and protect themselves online and offline.",
+    "When delivering child protection programming, ChildFund drives impact through locally led development, child participation, safeguarding, advocacy, accountability and value for money"
+  ],
+  "protectionDomains": [
+    "Capacity of family",
+    "Capable and coordinated services",
+    "Links between national systems and communities",
+    "Child and community-led prevention and response",
+    "Policy and legislation",
+    "Data and evidence",
+    "Mobilising adequate resourcing",
+    "Social norms and practices"
+  ],
+  "theory": "Our Theory of Change is underpinned by the Convention on the Rights of the Child and the Sustainable Development Goals. It specifically recognises the rights of children and young people in relation to education, health, participation, and protection and acknowledges the emergence of the digital environment and the impacts of human-induced climate change.",
+  "strategy": [
+    "Our Theory of Change encompasses a particular focus on the right of participation for children in crafting solutions and creating lasting change.",
+    "Enabling, empowering and protecting children",
+    "Advancing Localisation and Partnership",
+    "Sustainable and Fit for Future Organisation"
+  ],
+  "partnerIntro": "ChildFund works closely with local NGOs by strengthening their capacities and utilise their expertise to leverage our resources to amplify their work to bring change to the life of children in their target areas.",
+  "stories": [
+    {
+      "id": "learning-to-stay-safe-online",
+      "slug": "learning-to-stay-safe-online",
+      "locale": "en",
+      "title": "Learning to Protect Myself and My Community Online",
+      "body": [
+        "Sineth (given name) is 15 years old and in grade 11. The fourth child in her family, she lives with her parents and siblings in Kampong Trabaek district, Prey Veng province. In this rural community—as across much of Cambodia—mobile phones have become part of young people’s everyday lives almost as quickly as electricity and internet access have reached their villages.",
+        "Before Sineth joined ChildFund’s Swipe Safe project in July 2025, this everyday reliance on phones and social media came with little understanding of the risks. Children in her community were constantly online, yet few knew how to stay safe or what could go wrong. Many parents also had limited awareness of the online and offline risks their children faced. This gap between generations meant that, when something did go wrong online, children were often too afraid to tell their parents.",
+        "Quietly, this combination was taking a toll on the whole community. Children were spending too much time glued to their phones and were vulnerable to online scams, abuse and the pull of online gaming. At home, relationships between children and parents were often strained. In some families, children faced blame or violence rather than support when problems arose. In an environment like this, a single risky click could spiral into something far more serious—simply because no one around the child knew how to help.",
+        "Sineth’s turning point came when she was selected for the Swipe Safe Training of Trainers. She continued building on what she had learned by taking part in Swipe Safe project activities, deepening her understanding of core internet concepts and learning to use online platforms with far greater care. But she did not keep that knowledge to herself. Sineth went on to facilitate Swipe Safe training sessions, sharing what she knew with other children and parents across her community.",
+        "Looking back over the past year, Sineth says the biggest change began with her—and then spread to the people around her. “I gained knowledge on online safety, and I know how to protect myself from online and offline risks,” she says. “I am confident to share my knowledge with other parents and children in my community.” She has also gained practical skills that matter far beyond the training room: how to report problems on online platforms and how to seek help from the right person when something is not right.",
+        "The change has not stopped with Sineth. Through the training sessions she has helped deliver, other children in the community now understand how to use online platforms safely, recognise risks and respond when they encounter trouble—including by reporting it. Parents have been part of the same journey, gaining a clearer understanding of online safety and the risks digital platforms can pose to their children.",
+        "For Sineth, the most meaningful change has been at home. “It helped build trust between children and parents, and it builds family happiness,” she reflects. Where children once kept problems to themselves out of fear, they are now more willing to turn to their parents when something is wrong. Sineth attributes this shift directly to the knowledge the training has spread throughout her community. As children and parents learned side by side, online risk became something families could talk about together—not a subject defined by fear and silence.",
+        "Sineth is proud of how far her community has come, but she is equally clear about the work still ahead. Not every child or parent has yet been reached by the training, and online scams, abuse and excessive gaming have not disappeared. Her hope is simple but powerful: a community where parents and children are close enough to speak openly, where young people use their phones responsibly, and where online bullying and gaming-related problems no longer threaten their wellbeing—so every child can grow up safer online."
+      ],
+      "excerpt": "Through Swipe Safe, a young facilitator helps children and parents build safer digital lives.",
+      "sector": "Child Protection",
+      "province": "Prey Veng",
+      "fiscalYear": "2025-26",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/learning-to-stay-safe-online-1.webp",
+        "alt": "Child Protection activities with children and community members in Prey Veng",
+        "width": 1600,
+        "height": 1200
+      },
+      "gallery": [
+        {
+          "src": "/content/learning-to-stay-safe-online-1.webp",
+          "alt": "Child Protection activities with children and community members in Prey Veng",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "/content/learning-to-stay-safe-online-2.webp",
+          "alt": "Child Protection activities with children and community members in Prey Veng",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "/content/learning-to-stay-safe-online-3.webp",
+          "alt": "Child Protection activities with children and community members in Prey Veng",
+          "width": 1200,
+          "height": 1600
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "when-a-teacher-leads",
+      "slug": "when-a-teacher-leads",
+      "locale": "en",
+      "title": "When a Teacher Leads, a Community Follows",
+      "body": [
+        "\"I am now confident enough to lead the class, create more teaching materials, organize fun games, and sing with my students.\"",
+        "Just a year earlier, Vanny (given name) could hardly imagine saying those words.",
+        "In June 2024, Vanny, a woman in her late twenties, stepped into a community preschool classroom for the first time as a teacher. Without formal and with very limited teaching and learning materials, she did not feel confident teaching her 19 students aged 3 to 5. To manage the new role challenge, she relied mostly on the teaching style of the former teacher.",
+        "When she began her journey, Vanny faced many obstacles. Community engagement was low, and the preschool lacked the materials needed to create an effective learning environment. Despite these challenges, she held on to a strong sense of hope. She often shared her dreams with her family, envisioning herself as a role model who could inspire others to value education. She also hoped to see more people in her community secure decent jobs without having to leave home in search of work.",
+        "\"I am passionate about working with children aged 3 to 5 to help them access education and enroll in school, and I am so excited to see parents becoming more engaged.\"",
+        "In June 2024, with the support of the Commune Council, the Committee for Women and Children (CCWC), and local leaders, Vanny was selected as a community preschool teacher. Having previously served as a community volunteer and community social worker, she was already known and trusted by local authorities and community members for her commitment and dedication.",
+        "Soon after, she received intensive training on teaching methods, classroom and behavior management, inclusive education, and other key areas that helped strengthen her skills and confidence.",
+        "The changes that followed were remarkable. As Vanny grew into her role, community support steadily increased, and more families began enrolling their children in preschool. Between 2023 and 2025, student enrollment rose from 19 to 54. Community members contributed USD 470 to build a playground and develop teaching and learning materials for the classroom. Encouraged by Vanny's commitment and the visible improvements in the school, they also began contributing 2,000 riels (USD 0.50) per month to support the purchase and production of additional learning materials. Today, children enjoy coming to school and attend regularly.",
+        "\"I am now confident enough to lead the class, create more teaching materials to support students' learning, organize fun games, and sing with my students.\"",
+        "Looking ahead, Vanny hopes to strengthen partnerships with parents by holding quarterly meetings to share children's learning progress and encourage greater support at home. She also plans to work closely with local authorities and other stakeholders to secure more teaching materials and further strengthen community engagement, ensuring that every child has the opportunity to learn and thrive."
+      ],
+      "excerpt": "A preschool teacher brings families together to create better learning opportunities for young children.",
+      "sector": "Education",
+      "province": "Battambang",
+      "fiscalYear": "2025-26",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/when-a-teacher-leads-1.webp",
+        "alt": "Education activities with children and community members in Battambang",
+        "width": 1280,
+        "height": 960
+      },
+      "gallery": [
+        {
+          "src": "/content/when-a-teacher-leads-1.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/content/when-a-teacher-leads-2.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/content/when-a-teacher-leads-3.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/content/when-a-teacher-leads-4.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "/content/when-a-teacher-leads-5.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1600,
+          "height": 1200
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "a-journey-to-a-safer-community",
+      "slug": "a-journey-to-a-safer-community",
+      "locale": "en",
+      "title": "Ponleu’s Journey to Create a Safer Community",
+      "body": [
+        "“I no longer use violence or blame children when they make mistakes. Instead, I guide them with understanding.”",
+        "At 21, Ponleu (given name) is a dedicated youth volunteer with Operations Enfants du Cambodge (OEC), supporting the Safe Community for Children project funded by ChildFund Cambodia. Living in a family of eight with six siblings, she has grown from a concerned young community member and youth member into a confident youth facilitator helping children learn how to protect themselves from violence and abuse.",
+        "Before joining the project, Ponleu often felt distressed by what she saw around her. \"I felt bad, irritable, and angry,\" she recalled. \"I did not understand how to guide my siblings and children in a positive way.\" Children and young people in her community, including her own siblings, sometimes displayed poor attitudes and behaviours, engaging in dangerous activities and experienced violence or abuse. Although she wanted to help, she did not know how to guide them positively. She recalled feeling frustrated, stressed, and powerless as she watched these challenges unfold around her.",
+        "In March 2025, when the second phase of the project began, the Commune Committee for Women and Children (CCWC) and village chief selected Ponleu to become a youth facilitator. Seeing this as an opportunity to make a difference, she eagerly accepted the role because she wanted to gain knowledge and skills that would help children stay safe from all forms of abuse and violence.",
+        "Through Training of Trainers (ToT) sessions on Self-Protective Behaviour (SPB), facilitation skills, ongoing mentoring, refresher training, and strong support from OEC and the CCWC, Ponleu gradually developed the confidence she once lacked. She explained that “Before joining the project, my knowledge was limited and I did not feel capable and confident of leading training sessions.” With continuous support and coaching, she became motivated and confident enough to facilitate learning activities for children in her community.",
+        "The transformation extended beyond her volunteer role and into her personal life. Through mentoring and practical experience, Ponleu learned to manage her emotions, communicate more positively, and replace anger with patience and understanding.",
+        "\"After joining the project, I changed a lot. I became more reasonable. I do not use violence or blame younger siblings when they do something wrong. I use guiding words instead.\"",
+        "Her family quickly noticed the difference. They observed that she was calmer, less irritable, and more reasonable in the way she interacted with others.",
+        "Inspired by her own growth, Ponleu began sharing her knowledge with family members and community members. She encouraged peaceful conflict resolution, promoted positive parenting practices, and became more active in community discussions on child protection. During CCWC meetings, she regularly raised concerns affecting children and advocated for solutions and support, ensuring that children and families received additional support when needed.",
+        "Today, Ponleu is a passionate advocate for child safety. The greatest reward of her volunteer work, she says, is seeing children gain the knowledge and confidence to protect themselves.",
+        "\"What I enjoy most is going out to share knowledge with children and seeing them understand how to protect themselves.\"",
+        "So far, she has facilitated SPB sessions for a children's group of 20 children, including six girls and one child with a disability.",
+        "The impact can be seen in the lives of the children she supports. One child shared that the training helped him understand his rights, recognize different forms of abuse, manage his emotions, and protect himself from potential harm. He now applies these lessons in daily life and shares them with his friends and family.",
+        "Another child explained that the training increased her confidence and helped her make safer decisions. She learned to avoid risky situations, seek support from trusted adults when needed, and better protect herself from harm. She also appreciated the interactive activities, which made learning enjoyable and easy to understand.",
+        "Parents have noticed positive changes as well. One father shared that his son regularly returned home from the sessions eager to discuss what he had learned. He observed improvements in his son's awareness, communication, and confidence, and believes the programme has helped him better understand how to stay safe and protect himself.",
+        "Looking ahead, Ponleu remains deeply committed to creating a safer future for children.",
+        "\"My plan is to see every child free from all forms of violence and abuse, and I will continue to use this knowledge to share with every child in the community.\"",
+        "She plans to continue volunteering, expand SPB learning opportunities to more children, and work closely with local authorities to ensure that child protection knowledge reaches every village in her community.",
+        "Her message to parents is simple yet powerful:",
+        "\"Solving a problem with violence is not a good solution. Please stop all use of violence and abuse against children.\"",
+        "Once feeling powerless to help, Ponleu is now helping build a community where children can grow up safer, more confident, and better protected from harm. Her journey demonstrates how investing in one motivated young person can spark meaningful change that reaches children, families, and the wider community."
+      ],
+      "excerpt": "A youth volunteer helps children develop the knowledge and confidence to protect themselves.",
+      "sector": "Child Protection",
+      "province": "Battambang",
+      "fiscalYear": "2025-26",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/a-journey-to-a-safer-community-1.webp",
+        "alt": "Child Protection activities with children and community members in Battambang",
+        "width": 1148,
+        "height": 801
+      },
+      "gallery": [
+        {
+          "src": "/content/a-journey-to-a-safer-community-1.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 1148,
+          "height": 801
+        },
+        {
+          "src": "/content/a-journey-to-a-safer-community-2.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/content/a-journey-to-a-safer-community-3.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 1211,
+          "height": 908
+        },
+        {
+          "src": "/content/a-journey-to-a-safer-community-4.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 942,
+          "height": 530
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "from-farmer-to-child-protection-champion",
+      "slug": "from-farmer-to-child-protection-champion",
+      "locale": "en",
+      "title": "From Concerned Farmer to Child Protection Champion",
+      "body": [
+        "“When I saw children being abused, it hurt me, but I didn't know how to help.” Today, Sous Sdey is helping vulnerable children find safety, hope, and a brighter future.",
+        "In Sung Community, Samlout District, 40-year-old farmer and father of three, Mr. Sous Sdey, could not ignore the suffering around him. He saw children experiencing neglect, violence, and the painful consequences of irresponsible parenting. “I felt pity and compassion for the little children whose parents were irresponsible,” he recalls. Although he desperately wanted to help, he lacked the skills and authority to support child victims effectively. “When I saw children being abused, it hurt me. I wanted to help, but I could only report the cases to local authorities, but the response is slow.”",
+        "Everything changed in 2022 when Sous Sdey joined the Safe Community for Children project as a Community Social Worker. Through intensive training, mentoring, and close support from OEC, ChildFund Cambodia, local authorities, and government service providers, he gained the knowledge, confidence, and practical skills needed to protect vulnerable children and support families in crisis.",
+        "The transformation began at home. Applying positive parenting and communication techniques, Sous Sdey created a warmer and more respectful family environment. “My family has become more harmonious and closer,” he says. This personal change strengthened his belief that lasting community change starts with individuals and families.",
+        "Today, Sous Sdey is a trusted advocate for children in his community. He has supported 21 child protection cases, successfully closing eight and helping stabilize many others. “It’s not just about closing a case; it’s about opening a door to the future for a child. That’s the real reward,” he remarks. One case remains especially close to his heart: a boy who had spent a year in prison after associating with a group of gangsters and was too ashamed to return to school. Refusing to let the child give up on his future, Sous Sdey brought together local leaders, teachers, and community members to support the child. He personally accompanied the boy back to school and continued to mentor him. Today, that same boy is thriving in Grade 12 and serves as his class president. “He just needed someone to believe in him,” Sous Sdey reflects.",
+        "Looking ahead, Sous Sdey remains committed to his mission: “I want to become a strong and capable social worker who can reduce children’s vulnerability and provide a compassionate response to every child in need.”"
+      ],
+      "excerpt": "A community social worker gains the skills and confidence to support children and families.",
+      "sector": "Child Protection",
+      "province": "Battambang",
+      "fiscalYear": "2025-26",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/from-farmer-to-child-protection-champion-1.webp",
+        "alt": "Child Protection activities with children and community members in Battambang",
+        "width": 576,
+        "height": 720
+      },
+      "gallery": [
+        {
+          "src": "/content/from-farmer-to-child-protection-champion-1.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 576,
+          "height": 720
+        },
+        {
+          "src": "/content/from-farmer-to-child-protection-champion-2.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/content/from-farmer-to-child-protection-champion-3.webp",
+          "alt": "Child Protection activities with children and community members in Battambang",
+          "width": 1280,
+          "height": 964
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "children-enjoy-their-childhood",
+      "slug": "children-enjoy-their-childhood",
+      "locale": "en",
+      "title": "Children Enjoy Their Childhood Through Children's Groups",
+      "body": [
+        "\"I used to use inappropriate words and physical violence with my brother,\" Sothea recalls. \"Now, I help him with his studies and speak up for children's issues in my community.\"",
+        "Fourteen-year-old Sothea (given name) from O'Krieng Senchey district in Kratie Province grew up in an environment where violence was often considered a normal part of discipline. Interactions with her brother were frequently marked by harsh words and physical fighting, and she also experienced violence from her parents. Like many children in her community, she had limited knowledge of child rights, child abuse, and available support systems, leaving her without the confidence or skills to protect herself or help other children facing similar situations.",
+        "Despite the violence she experienced, Sothea dreamed of a community where children could grow up safely and enjoy their childhood free from harm. She believed that,",
+        "\"Children will be able to protect themselves if they receive clear information about what child abuse is.\"",
+        "In June 2024, that belief began to take shape when she joined a children's group under the Safe Community for Children project implemented by WOMEN and funded by ChildFund Cambodia. Through 12 training sessions facilitated by youth trainers, Sothea gained knowledge and practical skills on child rights, self-protective behaviours, different forms of abuse, appropriate and inappropriate physical contact, online safety, migration and exploitation risks, emotional management, reporting mechanisms, and risk identification, equipping her to better protect herself and support other children in her community.",
+        "The training became a turning point in her life.",
+        "\"The training really helps me. My knowledge has improved so much. Now, I am proud of myself, and I have changed my behaviour, especially towards my brother.\"",
+        "Armed with new knowledge and skills, Sothea began making positive changes at home. She reduced the use of inappropriate language and physical violence towards her younger brother and instead supported him with his studies in mathematics, social studies, science, and Khmer through the Ministry of Education's Primary Learning Programme (PLP). She also became more involved in household responsibilities, helping with cleaning, washing, cooking, and growing vegetables.",
+        "Beyond her family, Sothea developed stronger relationships with local authorities and actively participated in Commune Committee for Women and Children (CCWC) monthly meetings, where she raised issues affecting children in her community.",
+        "Today, Sothea's confidence has grown significantly.",
+        "\"Now, I am confident in raising children's issues during CCWC monthly meetings to help address child protection concerns, and I can serve as the MC during annual child advocacy events with government representatives.\"",
+        "Once a child with limited awareness and confidence, she has become a representative of her peers, speaking up for children's concerns and helping ensure their voices are heard in local decision-making processes."
+      ],
+      "excerpt": "A children’s group helps a young person build confidence, understand her rights and support her peers.",
+      "sector": "Child Protection",
+      "province": "Kratie",
+      "fiscalYear": "2025-26",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/children-enjoy-their-childhood-1.webp",
+        "alt": "Child Protection activities with children and community members in Kratie",
+        "width": 1600,
+        "height": 1200
+      },
+      "gallery": [
+        {
+          "src": "/content/children-enjoy-their-childhood-1.webp",
+          "alt": "Child Protection activities with children and community members in Kratie",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "/content/children-enjoy-their-childhood-2.webp",
+          "alt": "Child Protection activities with children and community members in Kratie",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "src": "/content/children-enjoy-their-childhood-3.webp",
+          "alt": "Child Protection activities with children and community members in Kratie",
+          "width": 1600,
+          "height": 1200
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "a-core-father-inspires-change",
+      "slug": "a-core-father-inspires-change",
+      "locale": "en",
+      "title": "How a Core Father Inspired Change at Home and in the Community",
+      "body": [
+        "For many years, Mr. Sovanphum, a 35-year-old father from Chetr Borei District in Kratie Province, believed that his main responsibility was simple: work hard and provide income for his family. Married with three children, two daughters and one son, he viewed caring for and educating young children as primarily a mother's role. One of his daughters attends a community preschool supported through the Play to Learn (P2L) Phase II Project.",
+        "Like many fathers in his community, Sovanphum had limited knowledge of positive parenting, child protection, nutrition, hygiene, gender equality, disability, and social inclusion. He also lacked confidence in expressing his opinions during community meetings and rarely saw himself as someone who could influence the development and wellbeing of young children.",
+        "That began to change in 2025 when he was selected as a core father under the Play to Learn for Early Childhood Education Project, implemented by Wathnakpheap Organisation with support from ChildFund Cambodia.",
+        "Through a series of training sessions, Sovanphum learned about positive parenting, child protection, nutrition, hygiene and sanitation, safe water, gender equality, disability, social inclusion, and the important roles and responsibilities of parents. More importantly, he began to see fatherhood differently.",
+        "Reflecting on his experience, he shared, “Before joining the project, I thought my responsibility as a father was only to earn money. Now I understand that my children also need my time, guidance, and love to support their learning and development.”",
+        "The training not only increased his knowledge but also transformed the way he interacts with his children.",
+        "Instead of leaving childcare responsibilities entirely to his wife, Sovanphum now spends time with his children every evening. He talks with them about their day, reads stories, and plays learning activities together. When his children make mistakes, he no longer relies on scolding or punishment. Instead, he applies positive discipline techniques, listening to their feelings, explaining consequences, and encouraging positive behaviour through praise and guidance.",
+        "His involvement in his daughter's education has also grown significantly. He regularly accompanies her to school, communicates with teachers about her progress, and encourages learning activities at home. These changes have helped strengthen his relationship with his children while increasing his confidence as a parent.",
+        "For Sovanphum, the most significant change has been a shift in mindset.",
+        "Today, he no longer sees himself only as the family's breadwinner. He sees himself as an active caregiver, educator, and protector who plays an essential role in his children's learning and development. This new perspective has motivated him to become more involved not only within his family, but also in activities that support young children throughout his community.",
+        "As a core father, Sovanphum has become more than a participant. He has become a role model.",
+        "Community members regularly see him taking his daughter to school, participating in preschool improvement activities, attending core father meetings, and encouraging other fathers to spend more time supporting their children's growth and learning. Through his actions, he demonstrates that fathers can play a meaningful role in both family care and early childhood education.",
+        "“I am proud to be a core father because I have seen positive changes in my relationship with my children and in their learning and development,” he proudly said. “I will continue sharing what I have learned so more children can grow up in a safe, caring, and supportive environment.”",
+        "Sovanphum believes that continued coaching and support for parents and core fathers will help sustain these positive changes and ensure more children grow up in safe, caring, and supportive environments."
+      ],
+      "excerpt": "One father discovers how care, play and everyday learning can create change at home and in the community.",
+      "sector": "Education",
+      "province": "Kratie",
+      "fiscalYear": "2025-26",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/a-core-father-inspires-change-1.webp",
+        "alt": "Education activities with children and community members in Kratie",
+        "width": 1280,
+        "height": 960
+      },
+      "gallery": [
+        {
+          "src": "/content/a-core-father-inspires-change-1.webp",
+          "alt": "Education activities with children and community members in Kratie",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/content/a-core-father-inspires-change-2.webp",
+          "alt": "Education activities with children and community members in Kratie",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/content/a-core-father-inspires-change-3.webp",
+          "alt": "Education activities with children and community members in Kratie",
+          "width": 576,
+          "height": 1280
+        },
+        {
+          "src": "/content/a-core-father-inspires-change-4.webp",
+          "alt": "Education activities with children and community members in Kratie",
+          "width": 576,
+          "height": 1280
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "an-inclusive-school-for-every-child",
+      "slug": "an-inclusive-school-for-every-child",
+      "locale": "en",
+      "title": "Building an Inclusive School Where Every Child Belongs Through Community Action",
+      "body": [
+        "Every morning, preschool teacher Kolab (given name) welcomed children to Chnoul Tret Annex School, a small annex school connected to Beong Thmouy Primary School. With just one building housing two classrooms, one for preschool and another shared by Grades 1 and 2, the school served 46 children, including 24 girls and three children with disabilities.",
+        "Yet behind the laughter of children was a daily reality filled with challenges.",
+        "At the start of the 2024-2025 school year, the school environment was far from child-friendly or inclusive. The playground was covered in mud and scattered rocks, making it unsafe and unattractive for children to play. During the rainy season, children stepped through muddy patches; during the dry season, the exposed playground became unbearably hot because there was no roof or shade.",
+        "Water was another constant struggle. Although the school had three water jars and two storage tanks, they could only hold enough water for part of the year. In the dry season, supplies quickly ran out. Teachers often had to carry water from distant sources for school use, while parents occasionally contributed water when they could. Even then, it was often not enough.",
+        "For children with disabilities, these conditions created additional barriers. Participating in activities such as gardening, learning, and playing alongside their peers was difficult. The school environment was not fully accessible, limiting opportunities for every child to learn and thrive equally.",
+        "Everything began to change when Chnoul Tret Annex School was selected for support through the Disability Empowerment and Education Project Phase II (DEEP II), implemented by ChildFund Cambodia in partnership with Khmer NGO for Education (KHEN) and funded through Australian Aid. The selection was made through consultations involving local authorities, school leaders, the School Management Committee, and the District Office of Education, Youth and Sport.",
+        "In late November 2024, community members, teachers, parents, commune council representatives, students, and the School Management Committee came together with a shared vision: to create a better school for their children.",
+        "Within just a few weeks, the school underwent a remarkable transformation.",
+        "The muddy, rocky compound was cleaned and improved. The once hot and uninviting playground became a cooler, safer, and more welcoming space where children could gather, play, and interact freely. Community members also stepped forward to support the school's water needs, regularly providing between three and five cubic meters of water each week whenever supplies ran low.",
+        "The changes extended beyond infrastructure.",
+        "Teachers received training on Inclusive Education, Disability Inclusion, Individual Education Plans (IEPs), Social and Emotional Learning (SEL), Positive Behaviour Management, Disability Assessment Tools, and Disaster Risk Reduction and Climate Change Adaptation. Equipped with new knowledge and practical skills, teachers became more confident in supporting children with diverse learning needs and ensuring that no child was left behind.",
+        "Kolab witnessed the impact every day.",
+        "\"The students are very happy with the renovated school,\" she shared enthusiastically. \"They now have safe places to play, facilities to take care of flowers, and enough water for their daily needs.\"",
+        "The difference was visible not only in the school environment, but also in student participation. School attendance increased dramatically, from around 70 percent at the beginning of the academic year to 95 percent after the improvements. During breaks, every child could be seen playing in the playground or spending time in the garden.",
+        "Parents noticed the changes too. According to Kolab, they felt more comfortable sending their children to school and communicated more regularly with teachers. The improved environment and stronger relationships helped build trust between families and the school.",
+        "\"For me as a teacher, the training helped a lot,\" Kolab explained. \"I have more skills to create learning materials and better support students in achieving their learning outcomes.\"",
+        "The transformation also inspired greater community ownership. By mid-June 2025, parents had contributed approximately USD 225 to support school improvements and environmental development. Encouraged by this collective effort, Kolab and other stakeholders are now exploring ways to raise additional funds to install a drilled well that would provide a reliable water source throughout both the rainy and dry seasons.",
+        "Looking back, Kolab sees the journey as proof of what can be achieved when communities work together.",
+        "Today, the smiles on the playground, the increased attendance, and the growing community support tell a powerful story: when a community invests in its children, a school becomes more than just a place to learn. It becomes a place where every child, including those with disabilities, has the opportunity to belong, participate, and reach their full potential."
+      ],
+      "excerpt": "Community action transforms a school into a safer, more inclusive place for every child to learn.",
+      "sector": "Education",
+      "province": "Battambang",
+      "fiscalYear": "2024-25",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/an-inclusive-school-for-every-child-1.webp",
+        "alt": "Education activities with children and community members in Battambang",
+        "width": 1200,
+        "height": 1600
+      },
+      "gallery": [
+        {
+          "src": "/content/an-inclusive-school-for-every-child-1.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "src": "/content/an-inclusive-school-for-every-child-2.webp",
+          "alt": "Education activities with children and community members in Battambang",
+          "width": 1600,
+          "height": 1200
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    },
+    {
+      "id": "capacity-building-child-protection",
+      "slug": "capacity-building-child-protection",
+      "locale": "en",
+      "title": "Transforming Lives: How Capacity Building Shaped Mrs. Chenda’s Role in Child Protection",
+      "body": [
+        "Mrs. Chenda (given name), 42, lives with her husband, a school director, and their three children—a 16-year-old daughter and two sons aged twelve and five—in O’Krieng Senchey district, Kratie province. Although she left school after completing Grade 9, Chenda became a commune council member responsible for the Commune Committee for Women and Children (CCWC).",
+        "Before the project began, Chenda carried out her duties based on existing practices and had not received training to strengthen her understanding of the role. She was not yet clear about all her responsibilities and had limited skills for responding to child protection concerns in the community. At times, she spoke harshly to community members seeking support and used physical and emotional punishment with her children at home.",
+        "As the Commune Committee for Women and Children focal point, Chenda was expected to help address child protection concerns affecting women and children in the community. However, she had not previously developed plans for home visits or consulted directly with women and children to understand their concerns, identify root causes and needs, and connect them with appropriate services.",
+        "When the project began in December 2022, Chenda and other local authorities received training on the Social Service Implementation Manual (SSIM), the child protection guidebook, basic social work, and positive parenting. The training was designed to help local authorities respond more effectively to child protection concerns in their communities.",
+        "Be trained in various topics, Chenda gained more knowledge on social service mapping, child protection system, child protection guidebook, positive parenting and counseling skills.",
+        "About a year later, Chenda had become more confident and effective in carrying out her roles and responsibilities. She became more considerate of other people’s feelings and better able to manage her own emotions when speaking with children and community members. She explained, “I know myself and my roles better, and I can manage my feelings after receiving training from the project. I learned to listen, observe, and be careful with my words because I can relate to people’s feeling when they are under stress and need my support.” By listening more carefully, Chenda could better understand the root causes of people’s concerns and build stronger relationships with children and community members seeking support. She also began preparing clear work plans and following up with each person who had experienced abuse, providing support according to the circumstances of the case.",
+        "Mrs. Chenda had actively participated in conducting community awareness raising on what she had learned from the project including child rights, domestic violence, child protection issues, family well-being, positive parenting, and report mechanisms. At the same time, she also applied the knowledge in daily life with her family. “My husband learned positive parenting skills from me, and now we always use motivating words with our kids,” she said. For instance, instead of speaking to her children aggressively as she did in the past, now she speaks to them positively and encouragingly."
+      ],
+      "excerpt": "Training and support help a community leader strengthen child protection and positive parenting.",
+      "sector": "Child Protection",
+      "province": "Kratie",
+      "fiscalYear": "2023-24",
+      "publishedAt": null,
+      "image": {
+        "src": "/content/capacity-building-child-protection-1.webp",
+        "alt": "Child Protection activities with children and community members in Kratie",
+        "width": 1067,
+        "height": 1600
+      },
+      "gallery": [
+        {
+          "src": "/content/capacity-building-child-protection-1.webp",
+          "alt": "Child Protection activities with children and community members in Kratie",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/content/capacity-building-child-protection-2.webp",
+          "alt": "Child Protection activities with children and community members in Kratie",
+          "width": 1067,
+          "height": 1600
+        }
+      ],
+      "source": "ChildFund Cambodia"
+    }
+  ],
+  "team": [
+    {
+      "name": "Boramey Hun",
+      "role": "Country Director",
+      "photo": {
+        "src": "/content/team-1.webp",
+        "alt": "Boramey Hun",
+        "width": 740,
+        "height": 900
+      }
+    },
+    {
+      "name": "Bunnarom Long",
+      "role": "Finance Team Lead",
+      "photo": {
+        "src": "/content/team-2.webp",
+        "alt": "Bunnarom Long",
+        "width": 700,
+        "height": 900
+      }
+    },
+    {
+      "name": "Hok Eng",
+      "role": "Child Protection Sector Lead",
+      "photo": {
+        "src": "/content/team-3.webp",
+        "alt": "Hok Eng",
+        "width": 900,
+        "height": 900
+      }
+    },
+    {
+      "name": "Nim Noun",
+      "role": "Education Sector Lead",
+      "photo": {
+        "src": "/content/team-4.webp",
+        "alt": "Nim Noun",
+        "width": 900,
+        "height": 900
+      }
+    },
+    {
+      "name": "SoriyaRasmey Sunn",
+      "role": "Sponsorship Relations Team Lead",
+      "photo": {
+        "src": "/content/team-5.webp",
+        "alt": "SoriyaRasmey Sunn",
+        "width": 900,
+        "height": 862
+      }
+    }
+  ],
+  "partners": [
+    {
+      "group": "current",
+      "shortName": "KHEN",
+      "name": "Khmer NGO for Education",
+      "url": "https://www.facebook.com/KhmerNGOforEducationKHEN/",
+      "logo": {
+        "src": "/content/partner-khen.webp",
+        "alt": "Khmer NGO for Education logo",
+        "width": 600,
+        "height": 364
+      }
+    },
+    {
+      "group": "current",
+      "shortName": "CAD",
+      "name": "Children’s Action for Development",
+      "url": "https://www.cadcambodia.org/",
+      "logo": {
+        "src": "/content/partner-cad.webp",
+        "alt": "Children’s Action for Development logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "group": "current",
+      "shortName": "OEC",
+      "name": "Operation Enfants du Cambodge",
+      "url": "https://oecbtb.org/index.php",
+      "logo": {
+        "src": "/content/partner-oec.webp",
+        "alt": "Operation Enfants du Cambodge logo",
+        "width": 600,
+        "height": 589
+      }
+    },
+    {
+      "group": "current",
+      "shortName": "KAFDOC",
+      "name": "Khmer Association for Development of Countryside",
+      "url": "https://www.kafdoc.org/",
+      "logo": {
+        "src": "/content/partner-kafdoc.webp",
+        "alt": "Khmer Association for Development of Countryside logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "group": "current",
+      "shortName": "WP",
+      "name": "Wathnakpheap",
+      "url": "https://wathnakpheap.org/",
+      "logo": {
+        "src": "/content/partner-wp.webp",
+        "alt": "Wathnakpheap logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "group": "current",
+      "shortName": "WOMEN",
+      "name": "Women Organisation for Modern Economy and Nursing",
+      "url": "https://womencambodia.org/",
+      "logo": {
+        "src": "/content/partner-women.webp",
+        "alt": "Women Organisation for Modern Economy and Nursing logo",
+        "width": 600,
+        "height": 424
+      }
+    },
+    {
+      "group": "current",
+      "shortName": "CRDT",
+      "name": "Cambodian Rural Development Team",
+      "url": "https://www.crdt.org.kh/",
+      "logo": {
+        "src": "/content/partner-crdt.webp",
+        "alt": "Cambodian Rural Development Team logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "KAPE",
+      "name": "Kampuchea Action for Primary Education",
+      "url": "https://kapekh.org/en",
+      "logo": {
+        "src": "/content/partner-kape.webp",
+        "alt": "Kampuchea Action for Primary Education logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "LWD",
+      "name": "Lutheran Hope Cambodia Organization (formerly Life With Dignity)",
+      "url": "https://lhco.org.kh/about-us-3/",
+      "logo": {
+        "src": "/content/partner-lwd.webp",
+        "alt": "Lutheran Hope Cambodia Organization (formerly Life With Dignity) logo",
+        "width": 365,
+        "height": 95
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "CCPCR",
+      "name": "Cambodia Center for the Protection of Children’s Rights",
+      "url": "http://www.ccpcr.org.kh/",
+      "logo": {
+        "src": "/content/partner-ccpcr.webp",
+        "alt": "Cambodia Center for the Protection of Children’s Rights logo",
+        "width": 163,
+        "height": 167
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "KMR",
+      "name": "Komar Rikreay Association",
+      "url": "https://komarrikreaycambodia.wordpress.com/",
+      "logo": {
+        "src": "/content/partner-kmr.webp",
+        "alt": "Komar Rikreay Association logo",
+        "width": 296,
+        "height": 296
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "CDPO",
+      "name": "Cambodian Disabled People’s Organisation",
+      "url": "https://www.cdpo.org/en/home",
+      "logo": {
+        "src": "/content/partner-cdpo.webp",
+        "alt": "Cambodian Disabled People’s Organisation logo",
+        "width": 472,
+        "height": 600
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "NRD",
+      "name": "Northeastern Rural Development",
+      "url": "https://www.facebook.com/NRDsak.sivin/",
+      "logo": {
+        "src": "/content/partner-nrd.webp",
+        "alt": "Northeastern Rural Development logo",
+        "width": 402,
+        "height": 403
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "SSO",
+      "name": "Santisena Organization",
+      "url": "https://www.facebook.com/Santisenaorganization",
+      "logo": {
+        "src": "/content/partner-sso.webp",
+        "alt": "Santisena Organization logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "group": "past",
+      "shortName": "TFC",
+      "name": "Teach For Cambodia",
+      "url": "https://www.teachforcambodia.org/",
+      "logo": {
+        "src": "/content/partner-tfc.webp",
+        "alt": "Teach For Cambodia logo",
+        "width": 600,
+        "height": 210
+      }
+    }
+  ],
+  "government": [
+    {
+      "name": "Ministry of Foreign Affairs and International Cooperation",
+      "logo": {
+        "src": "/content/government-mofa.webp",
+        "alt": "Ministry of Foreign Affairs and International Cooperation logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "name": "Ministry of Education, Youth and Sport",
+      "logo": {
+        "src": "/content/government-moeys.webp",
+        "alt": "Ministry of Education, Youth and Sport logo",
+        "width": 128,
+        "height": 130
+      }
+    },
+    {
+      "name": "Ministry of Interior",
+      "logo": {
+        "src": "/content/government-moi.webp",
+        "alt": "Ministry of Interior logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "name": "Ministry of Social Affairs, Veterans and Youth Rehabilitation",
+      "logo": {
+        "src": "/content/government-mosvy.webp",
+        "alt": "Ministry of Social Affairs, Veterans and Youth Rehabilitation logo",
+        "width": 600,
+        "height": 562
+      }
+    },
+    {
+      "name": "Ministry of Women’s Affairs",
+      "logo": {
+        "src": "/content/government-mowa.webp",
+        "alt": "Ministry of Women’s Affairs logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "name": "National Committee for Counter Trafficking",
+      "logo": {
+        "src": "/content/government-ncct.webp",
+        "alt": "National Committee for Counter Trafficking logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "name": "National Committee for Disaster Management",
+      "logo": {
+        "src": "/content/government-ncdm.webp",
+        "alt": "National Committee for Disaster Management logo",
+        "width": 600,
+        "height": 600
+      }
+    },
+    {
+      "name": "Cambodian National Council for Children",
+      "logo": {
+        "src": "/content/government-cncc.webp",
+        "alt": "Cambodian National Council for Children logo",
+        "width": 599,
+        "height": 600
+      }
+    },
+    {
+      "name": "Ministry of Post and Telecommunications",
+      "logo": {
+        "src": "/content/government-mopt.webp",
+        "alt": "Ministry of Post and Telecommunications logo",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "name": "National Institute of Social Affairs",
+      "logo": {
+        "src": "/content/government-nisa.webp",
+        "alt": "National Institute of Social Affairs logo",
+        "width": 600,
+        "height": 599
+      }
+    }
+  ],
+  "donors": [
+    {
+      "name": "Australian Aid",
+      "logo": {
+        "src": "/content/donor-australian-aid.webp",
+        "alt": "Australian Aid logo",
+        "width": 700,
+        "height": 389
+      }
+    },
+    {
+      "name": "ChorogUsan for Children",
+      "logo": {
+        "src": "/content/donor-chorogusan.webp",
+        "alt": "ChorogUsan for Children logo",
+        "width": 308,
+        "height": 66
+      }
+    },
+    {
+      "name": "Korea International Cooperation Agency (KOICA)",
+      "logo": {
+        "src": "/content/donor-koica.webp",
+        "alt": "Korea International Cooperation Agency (KOICA) logo",
+        "width": 700,
+        "height": 169
+      }
+    },
+    {
+      "name": "Un Enfant par la Main",
+      "logo": {
+        "src": "/content/donor-uefplm.webp",
+        "alt": "Un Enfant par la Main logo",
+        "width": 280,
+        "height": 130
+      }
+    }
+  ],
+  "reports": [
+    {
+      "title": "Cambodia Annual Report",
+      "period": "2024–25",
+      "locale": "en",
+      "file": "/content/annual-report-25.pdf",
+      "size": 4150168,
+      "cover": {
+        "src": "/content/report-25.webp",
+        "alt": "Cambodia Annual Report 2024–25",
+        "width": 778,
+        "height": 1100
+      }
+    },
+    {
+      "title": "Cambodia Annual Report",
+      "period": "2023–24",
+      "locale": "en",
+      "file": "/content/annual-report-24.pdf",
+      "size": 8733477,
+      "cover": {
+        "src": "/content/report-24.webp",
+        "alt": "Cambodia Annual Report 2023–24",
+        "width": 778,
+        "height": 1100
+      }
+    }
+  ]
+}
