@@ -1,0 +1,57 @@
+.hero{position:relative;isolation:isolate;min-height:calc(100svh - 88px);overflow:hidden;background:var(--dark);color:#fff}
+.heroShape{position:absolute;z-index:-1;left:-11%;top:-8%;width:min(68%,960px);height:116%;border-radius:0 50% 50% 0;background:var(--green)}
+.heroInner{display:flex;align-items:center;justify-content:flex-end;width:min(100% - 2.5rem,1280px);min-height:calc(100svh - 88px);margin:auto}
+.hero h1{margin:0;text-align:right;font-size:clamp(4.5rem,9vw,9rem);line-height:.95}
+.hero h1 span{display:block}
+.hero h1 span+span{margin-top:.25em;color:var(--lime)}
+.formSection{padding:clamp(3rem,5vw,5rem) 0;background:var(--cream)}
+.formLayout{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(2rem,4vw,4rem);align-items:start;width:min(100% - 2.5rem,1280px);margin:auto}
+.contactInfo h2{margin-bottom:1rem;font-size:clamp(2.5rem,4vw,4rem)}
+.contactInfo>p{max-width:420px;margin-bottom:2rem;font-size:1.2rem;font-weight:600;line-height:1.35}
+.detailsCard{padding:clamp(1.5rem,3vw,2.5rem);border-radius:22px;background:var(--dark);color:#fff}
+.detailsGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
+.detailsGrid>a,.detailsGrid>div{display:flex;align-items:flex-start;gap:.85rem;min-width:0;font-size:.9rem;line-height:1.3}
+.detailsGrid>a:hover{color:var(--lime)}
+.detailsGrid strong,.detailsGrid span span{display:block}
+.detailsGrid strong{margin-bottom:.25rem}
+.detailIcon{width:1.5rem;height:1.5rem;flex:none}
+.socials{display:flex;align-items:center;justify-content:center;gap:.6rem;margin-top:2.5rem;font-size:.9rem}
+.socials>a{display:grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:3px;background:#fff;color:var(--dark);font-size:.75rem;font-weight:800;line-height:1}
+.socials>a:hover{background:var(--lime);text-decoration:none}
+.form{display:flex;flex-direction:column;gap:1.2rem}
+.fieldGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.form label{display:flex;flex-direction:column;gap:.5rem;font-size:.95rem;font-weight:700}
+.form input,.form select,.form textarea{width:100%;border:0;background:#fff;color:var(--dark);font:inherit;font-weight:400;outline:2px solid transparent}
+.form input,.form select{height:3rem;padding:0 1.2rem;border-radius:999px}
+.form textarea{min-height:8rem;padding:1rem 1.2rem;border-radius:22px;resize:vertical}
+.form input:focus-visible,.form select:focus-visible,.form textarea:focus-visible{outline-color:var(--green)}
+.form button{min-height:3.5rem;margin-top:.2rem;border:0;border-radius:999px;background:var(--dark);color:var(--lime);font:700 1.2rem var(--font-block),sans-serif;text-transform:uppercase;cursor:pointer}
+.form button:hover{background:var(--green)}
+.form button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.feedbackSection{padding:clamp(3rem,5vw,5rem) 0;background:var(--green);color:#fff}
+.feedbackInner{width:min(100% - 2.5rem,1280px);margin:auto}
+.feedbackInner h2{margin-bottom:2rem;font-size:clamp(2.5rem,4vw,4rem)}
+.feedbackGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.feedbackGrid article{min-width:0;min-height:190px;padding:1.75rem;border-radius:20px;background:#fff;color:var(--dark);box-shadow:0 12px 30px #0b3d2517}
+.feedbackGrid h3{margin-bottom:1.25rem;font-size:clamp(1.3rem,2vw,1.75rem)}
+.feedbackGrid a{display:block;width:fit-content;max-width:100%;margin-top:.6rem;color:var(--dark);font-weight:600;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:.2em}
+.feedbackGrid a:hover{color:var(--green)}
+.faqSection{padding:clamp(3rem,6vw,6rem) 0;background:#fff}
+.faqLayout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,6vw,6rem);align-items:start;width:min(100% - 2.5rem,1280px);margin:auto}
+.faqList{display:flex;flex-direction:column}
+.faqList details{padding:0 1.5rem;border-top:1px solid #a7b9af}
+.faqList details:last-child{border-bottom:1px solid #a7b9af}
+.faqList summary{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:7rem;padding:1.5rem 0;cursor:pointer;font-size:clamp(1.05rem,1.4vw,1.25rem);font-weight:400;line-height:1.35;list-style:none}
+.faqList summary::-webkit-details-marker{display:none}
+.faqList summary span{position:relative;display:block;width:3rem;height:3rem;flex:none;border-radius:50%;background:var(--dark);color:#fff}
+.faqList summary span::before,.faqList summary span::after{position:absolute;top:50%;left:50%;background:currentColor;content:'';transform:translate(-50%,-50%)}
+.faqList summary span::before{width:1.25rem;height:2px}
+.faqList summary span::after{width:2px;height:1.25rem}
+.faqList details[open] summary span::after{display:none}
+.faqList summary:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.faqList p{margin:0;padding:0 4rem 1.5rem 0;line-height:1.5}
+.faqCopy{text-align:center}
+.faqCopy h2{font-size:clamp(2.5rem,5vw,5rem);line-height:.95}
+.faqCopy p{max-width:460px;margin:1.5rem auto 0;font-size:clamp(1.2rem,1.7vw,1.5rem);font-weight:600;line-height:1.25}
+@media(max-width:800px){.heroShape{left:-25%;width:75%}.formLayout,.faqLayout{grid-template-columns:1fr}.faqCopy{grid-row:1}.detailsCard{max-width:none}.feedbackGrid{grid-template-columns:1fr}}
+@media(max-width:600px){.hero,.heroInner{min-height:calc(100svh - 72px)}.heroShape{left:-55%;width:105%}.hero h1{font-size:clamp(3.5rem,13vw,5rem)}.fieldGrid,.detailsGrid{grid-template-columns:1fr}.faqCopy h2{font-size:clamp(2.5rem,10vw,4rem)}}

@@ -5,7 +5,7 @@ import content from '../data/client-content.json';
 const columns=[
   {title:'About Us',links:[
     {label:'Where We Have Made Impact',href:'/about-us/where-we-work'},
-    {label:'Our Theory of Change and Team',href:'/about-us/theory-and-team'},
+    {label:'Our Theory of Change',href:'/about-us/theory-and-team'},
     {label:'Our Partnership',href:'/about-us/our-partners-collaborators'},
     {label:'What We Do',href:'/what-we-do'},
   ]},

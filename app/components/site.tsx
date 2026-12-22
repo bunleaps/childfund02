@@ -4,6 +4,7 @@ import content from '../data/client-content.json';
 import ValuesSelector from './ValuesSelector';
 import SupportersSection from './SupportersSection';
 import Footer from './Footer';
+import ContactPage from './ContactPage';
 
 const c=content;
 const address='#A3, Street 604, Sangkat Beoung Kok II, Khan Toul Kork, Phnom Penh';
@@ -11,7 +12,7 @@ type Photo={src:string;alt:string;width:number;height:number};
 const visionPlaceholder:Photo={src:'/content/an-inclusive-school-for-every-child-1.webp',alt:'A teacher greeting children at school',width:1200,height:1600};
 function Picture({image,className='',priority=false}:{image:Photo;className?:string;priority?:boolean}){return <Image src={image.src} alt={image.alt} width={image.width} height={image.height} className={className} priority={priority}/>}
 const nav=[
- {label:'About Us',href:'/about-us/where-we-work',items:[['Where We Have Made Impact','/about-us/where-we-work'],['Our Theory of Change and Team','/about-us/theory-and-team'],['Our Partnership','/about-us/our-partners-collaborators']]},
+ {label:'About Us',href:'/about-us/where-we-work',items:[['Where We Have Made Impact','/about-us/where-we-work'],['Our Theory of Change','/about-us/theory-and-team'],['Our Partnership','/about-us/our-partners-collaborators']]},
  {label:'What We Do',href:'/what-we-do',items:[]},
  {label:'Making Impact',href:'/media-press-release',items:[['Publications','/media-press-release/publications'],['Impact Videos','/impact-videos'],['Stories of Change','/stories']]},
  {label:'Get Involved',href:'/opportunity',items:[]}
@@ -34,11 +35,16 @@ function ContactBand(){
     </div>
   </section>
 }
-function VisionSection(){return <Section id="home-vision" tone="lime"><div className="split vision-layout"><div className="vision-copy"><p className="eyebrow">Our vision</p><h2>A world<br/>without poverty</h2><p className="vision-lead">where all children and young people can say:</p><ul className="vision-outcomes"><li>I am safe</li><li>I am educated</li><li>I contribute</li><li>I have a future</li></ul></div><Picture image={visionPlaceholder} className="section-photo vision-photo"/></div></Section>}
-export function Home(){return <><Hero title="ChildFund Cambodia" image={c.images.home} featured home/><Section><div className="reading intro">{c.intro.map((p,i)=><p key={i}>{p}</p>)}</div></Section><VisionSection/><Section tone="green"><div className="split"><Picture image={c.images.mission} className="section-photo"/><div className="mission-copy"><p className="eyebrow">Our mission</p><h2>Every child can realise their rights</h2><p>We partner to create community and systems change which enables vulnerable children and young people, in all their diversity, to assert and realise their rights.</p></div></div></Section><Section id="home-values"><ValuesSelector values={c.values} image={c.images.values}/></Section><Section tone="green"><div className="section-heading"><h2>Stories of Change</h2><Link className="pill" href="/stories">All stories →</Link></div><StoryCards limit={3}/></Section><SupportersSection/><Section id="home-donors" tone="white"><h2>Our donors</h2><LogoGrid items={c.donors}/></Section><ContactBand/></>}
+function VisionSection(){return <Section id="home-vision" tone="lime"><div className="split vision-layout"><div className="vision-copy"><h2>Our vision</h2><p className="vision-lead">A world without poverty where all children and young people can say:</p><ul className="vision-outcomes"><li>I am safe</li><li>I am educated</li><li>I contribute</li><li>I have a future</li></ul></div><Picture image={visionPlaceholder} className="section-photo vision-photo"/></div></Section>}
+export function Home(){return <><Hero title={<><span>ChildFund</span><span className="home-hero-cambodia">Cambodia</span></>} image={c.images.home} featured home/><Section><div className="reading intro">{c.intro.map((p,i)=><p key={i}>{p}</p>)}</div></Section><VisionSection/><Section tone="green"><div className="split"><Picture image={c.images.mission} className="section-photo"/><div className="mission-copy"><h2>Our mission</h2><p>We partner to create community and systems change which enables vulnerable children and young people, in all their diversity, to assert and realise their rights.</p></div></div></Section><Section id="home-values"><ValuesSelector values={c.values} image={c.images.values}/></Section><Section tone="green"><div className="section-heading"><h2>Stories of Change</h2><Link className="pill" href="/stories">All stories →</Link></div><StoryCards limit={3}/></Section><SupportersSection/><Section id="home-donors" tone="white"><h2>Our donors</h2><LogoGrid items={c.donors}/></Section><ContactBand/></>}
 const provinces=['Battambang','Kratie','Prey Veng','Pursat','Kampong Thom','Kampong Cham','Kampong Chhnang','Kandal','Takeo','Sihanoukville','Ratanakiri','Siem Reap','Stung Treng'];
 export function Impact(){return <><Hero title={<>Where We<br/>Have Made Impact</>} wideTitle/><Section><p className="eyebrow">Across Cambodia</p><h2>Where We Have Made Impact</h2><div className="province-grid">{provinces.map(p=><span key={p}>{p}</span>)}</div></Section><ContactBand/></>}
-export function Theory(){return <><Hero title="Our Theory of Change"/><Section><div className="reading"><h2>Our Theory of Change</h2><p>{c.theory}</p><p>{c.strategy[0]}</p></div><div className="priority-grid">{c.strategy.slice(1).map((p,i)=><article key={p}><span>0{i+1}</span><h3>{p}</h3></article>)}</div></Section><Section tone="white"><h2>Our leadership team</h2><div className="team-grid">{c.team.map(t=><article key={t.name}><Picture image={t.photo} className="team-photo"/><h3>{t.name}</h3><p>{t.role}</p></article>)}</div></Section><ContactBand/></>}
+export function Theory(){return <>
+  <Hero title="Our Theory of Change"/>
+  <Section><div className="theory-intro"><h2>Our Theory of Change</h2><p>{c.theory}</p><p>{c.strategy[0]}</p></div><div className="priority-grid theory-priorities">{c.strategy.slice(1).map((p,i)=><article key={p}><span>0{i+1}</span><h3>{p}</h3></article>)}</div></Section>
+  <Section id="leadership-team" tone="white"><h2>Our leadership team</h2><div className="team-grid">{c.team.map(t=><article key={t.name}><Picture image={t.photo} className="team-photo"/><h3>{t.name}</h3><p>{t.role}</p></article>)}</div></Section>
+  <ContactBand/>
+</>}
 function LogoGrid({items}:{items:{name:string;logo:Photo;url?:string}[]}){
   return <div className="logo-grid">{items.map(item=>{
     const cardContent=<><Picture image={item.logo} className="logo-image"/><span className="logo-label">{item.name}</span></>;
@@ -60,7 +66,6 @@ export function Programmes(){
       <div className="priority-grid">{c.protection.slice(6,9).map((p,i)=><article key={i}><h3>{p.split(' - ')[0]}</h3><p>{p.split(' - ')[1]}</p></article>)}</div>
       <p className="reading">{c.protection[9]}</p>
     </Section>
-    <Section id="programme-stories" tone="white"><h2>Stories from our programmes</h2><StoryCards limit={3}/></Section>
     <ContactBand/>
   </>;
 }
@@ -69,4 +74,4 @@ export function Story({story}:{story:(typeof c.stories)[number]}){return <><Hero
 export function Publications(){return <><Hero title="Publications"/><Section><p className="eyebrow">Making Impact</p><h2>Our publications</h2><p>Read about our work and impact in Cambodia.</p><div className="report-grid">{c.reports.map(r=><a href={r.file} target="_blank" rel="noreferrer" className="report-card" key={r.period}><Picture image={r.cover}/><h3>{r.title} {r.period}</h3><span>Open PDF →</span></a>)}</div></Section></>}
 export function Videos(){return <Section tone="green"><p className="eyebrow">Making Impact</p><h2>Impact Videos</h2><p>New impact videos will appear here when they are available.</p></Section>}
 export function Involved(){return <><Hero title="Get Involved"/><Section><h2>Careers</h2><p>There are no current vacancies. Please check back for future opportunities.</p></Section><Section tone="lime"><h2>Volunteer and Intern</h2><p>There are no current volunteer or internship opportunities. For enquiries, please <Link href="/contact-us">contact us</Link>.</p></Section></>}
-export function Contact(){return <><Hero title="Contact Us"/><Section><div className="split"><div><h2>Get in touch</h2><p>For general enquiries and partnerships, contact ChildFund Cambodia.</p><p><a href="tel:+85523997113">+855 (0) 23 997 113</a></p><p><a href="mailto:info@childfund.org.kh">info@childfund.org.kh</a></p><p>{address}</p></div><div className="contact-card"><h3>Choose an enquiry</h3><div className="contact-options"><a className="contact-option" href="mailto:info@childfund.org.kh?subject=General%20enquiry"><span>General enquiry</span><span className="contact-option-arrow" aria-hidden="true">→</span></a><a className="contact-option" href="mailto:info@childfund.org.kh?subject=Partnership%20enquiry"><span>Partnership enquiry</span><span className="contact-option-arrow" aria-hidden="true">→</span></a><a className="contact-option" href="mailto:info@childfund.org.kh?subject=Opportunities"><span>Opportunities</span><span className="contact-option-arrow" aria-hidden="true">→</span></a><a className="contact-option" href="mailto:info@childfund.org.kh?subject=Other%20enquiry"><span>Other enquiry</span><span className="contact-option-arrow" aria-hidden="true">→</span></a></div></div></div></Section><Section tone="lime"><h2>Feedback and safeguarding</h2><div className="priority-grid"><article><h3>Feedback or complaint</h3><a href="mailto:feedback@childfund.org.kh">feedback@childfund.org.kh</a></article><article><h3>Child safeguarding and PSEAH</h3><a href="mailto:cs-pseah@childfund.org.kh">cs-pseah@childfund.org.kh</a><a href="tel:+85590660007">090 660 007</a></article><article><h3>Whistleblowing</h3><a href="https://childfund.whispli.com/anonymous_reporting_mechanism?locale=en" target="_blank" rel="noreferrer">Report through Whispli →</a></article></div></Section></>}
+export function Contact(){return <><ContactPage/><ContactBand/></>}

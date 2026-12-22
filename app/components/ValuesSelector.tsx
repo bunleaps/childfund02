@@ -32,7 +32,9 @@ export default function ValuesSelector({values,image}:{values:Value[];image:Phot
             </div>
             <div className="value-feature-copy" aria-live="polite" aria-atomic="true">
               <h3>{value.title}</h3>
-              <ul>{value.items.map((item,itemIndex)=><li key={itemIndex}>{item}</li>)}</ul>
+              <div className="value-feature-columns">
+                {[value.items.slice(0,Math.ceil(value.items.length/2)),value.items.slice(Math.ceil(value.items.length/2))].map((column,columnIndex)=><ul key={columnIndex}>{column.map((item,itemIndex)=><li key={itemIndex}>{item}</li>)}</ul>)}
+              </div>
             </div>
           </>}
         </article>;

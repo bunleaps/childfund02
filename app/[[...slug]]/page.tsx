@@ -4,7 +4,7 @@ import {SiteShell, Home, Impact, Theory, Partnerships, Programmes, Stories, Stor
 import content from '../data/client-content.json';
 
 const titles:Record<string,string>={
-  '':'ChildFund Cambodia','about-us/where-we-work':'Where We Have Made Impact','about-us/theory-and-team':'Our Theory of Change and Team','about-us/our-partners-collaborators':'Our Partnership',
+  '':'ChildFund Cambodia','about-us/where-we-work':'Where We Have Made Impact','about-us/theory-and-team':'Our Theory of Change','about-us/our-partners-collaborators':'Our Partnership',
   'what-we-do':'What We Do','stories':'Stories of Change','media-press-release':'Making Impact','media-press-release/publications':'Publications','impact-videos':'Impact Videos','opportunity':'Get Involved','contact-us':'Contact Us'
 };
 function route(parts?:string[]){return (parts||[]).join('/')}
