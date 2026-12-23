@@ -280,6 +280,11 @@
   font-weight: 800;
 }
 
+.province-grid span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .priority-grid {
   display: grid;
   grid-template-columns: repeat(3,1fr);
@@ -560,9 +565,6 @@
     gap: 1rem;
     padding-top: 3rem;
   }
-  .hero h1 {
-    font-size: clamp(2.8rem,12vw,5rem);
-  }
   .hero-photo {
     height: 300px;
     width: 100%;
@@ -578,7 +580,7 @@
     grid-template-columns: 1fr;
   }
   .province-grid {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2,minmax(0,1fr));
   }
   .team-grid {
     grid-template-columns: repeat(2,1fr);

@@ -14,7 +14,6 @@
 
 .contactInfo h2 {
   margin-bottom: 1rem;
-  font-size: clamp(2.5rem,4vw,4rem);
 }
 
 .contactInfo>p {
@@ -172,7 +171,6 @@
 
 .feedbackInner h2 {
   margin-bottom: 2rem;
-  font-size: clamp(2.5rem,4vw,4rem);
 }
 
 .feedbackGrid {
@@ -193,7 +191,6 @@
 
 .feedbackGrid h3 {
   margin-bottom: 1.25rem;
-  font-size: clamp(1.3rem,2vw,1.75rem);
 }
 
 .feedbackGrid a {
@@ -309,7 +306,6 @@
 }
 
 .faqCopy h2 {
-  font-size: clamp(2.5rem,5vw,5rem);
   line-height: 1.15;
 }
 
@@ -345,8 +341,5 @@
 @media (max-width:600px) {
   .fieldGrid,.detailsGrid {
     grid-template-columns: 1fr;
-  }
-  .faqCopy h2 {
-    font-size: clamp(2.5rem,10vw,4rem);
   }
 }

@@ -21,12 +21,10 @@
 
 .vision-copy h2,.mission-copy h2 {
   margin-bottom: 1.1rem;
-  font-size: clamp(3.5rem,5.5vw,5.5rem);
 }
 
 .mission-copy h2 {
   white-space: nowrap;
-  font-size: clamp(3rem,5vw,5.5rem);
 }
 
 .vision-copy .vision-lead {
@@ -63,9 +61,6 @@
   }
   .vision-photo {
     height: 320px;
-  }
-  .vision-copy h2,.mission-copy h2 {
-    font-size: clamp(2.8rem,11vw,4rem);
   }
   .mission-copy h2 {
     white-space: normal;

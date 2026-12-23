@@ -22,9 +22,9 @@ export default function Partnerships() {
       <Section id="ngo-partners">
         <h2>Our NGO Partners</h2>
         <p className="partner-description">{content.partnerIntro}</p>
-        <h3>Current partners</h3>
+        <h3 className="partner-subheading">Current partners</h3>
         <LogoGrid items={currentPartners} />
-        <h3 className="subheading">Past partnerships</h3>
+        <h3 className="partner-subheading subheading">Past partnerships</h3>
         <LogoGrid items={pastPartners} />
       </Section>
 

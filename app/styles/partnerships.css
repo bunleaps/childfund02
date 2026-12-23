@@ -2,6 +2,10 @@
   margin-bottom: 1.5rem;
 }
 
+#ngo-partners .partner-subheading {
+  font-size: var(--type-subsection);
+}
+
 #ngo-partners .partner-description {
   max-width: none;
   margin: 0 0 2.75rem;

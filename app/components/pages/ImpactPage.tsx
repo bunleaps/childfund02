@@ -24,7 +24,7 @@ export default function Impact() {
       <Hero
         title={
           <>
-            Where We<span className="hero-title-second"> Have Made Impact</span>
+            Where We Have<span className="hero-title-second"> Made Impact</span>
           </>
         }
         wideTitle

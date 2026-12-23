@@ -3,6 +3,10 @@
   --green: #009541;
   --lime: #cffe18;
   --cream: #fff1e2;
+  --type-hero: clamp(3rem,7vw,7rem);
+  --type-section: clamp(2.5rem,4.5vw,4.5rem);
+  --type-subsection: clamp(1.75rem,2.5vw,2.5rem);
+  --type-card-title: clamp(1.25rem,1.6vw,1.5rem);
 }
 
 * {
@@ -35,21 +39,22 @@ h1,h2,h3,p {
 
 h1,h2,h3 {
   font-family: var(--font-block),var(--font-sans),sans-serif;
-  line-height: 1.08;
+  line-height: 1.12;
 }
 
 h1 {
-  font-size: clamp(3rem,7vw,7rem);
+  font-size: var(--type-hero);
   text-transform: uppercase;
 }
 
 h2 {
-  font-size: clamp(2rem,4vw,4rem);
+  font-size: var(--type-section);
   text-transform: uppercase;
 }
 
 h3 {
-  font-size: 1.35rem;
+  font-size: var(--type-card-title);
+  line-height: 1.2;
 }
 
 p {
@@ -63,4 +68,16 @@ ul {
 .container {
   width: min(100% - 2.5rem,1180px);
   margin-inline: auto;
+}
+
+@media (max-width:600px) {
+  :root {
+    --type-hero: clamp(2.8rem,12vw,5rem);
+  }
+}
+
+@media (max-width:360px) {
+  :root {
+    --type-section: 2.25rem;
+  }
 }
