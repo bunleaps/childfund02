@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="500" viewBox="0 0 570 500" role="img" aria-labelledby="title desc">
+  <title id="title">Eight domains of child protection systems</title>
+  <desc id="desc">Eight connected domains surround outcomes for children.</desc>
+  <circle cx="285" cy="250" r="184" fill="none" stroke="#bfd5be" stroke-width="12"/>
+  <g fill="#009541">
+    <circle cx="285" cy="66" r="60"/>
+    <circle cx="415" cy="120" r="60"/>
+    <circle cx="469" cy="250" r="60"/>
+    <circle cx="415" cy="380" r="60"/>
+    <circle cx="285" cy="434" r="60"/>
+    <circle cx="155" cy="380" r="60"/>
+    <circle cx="101" cy="250" r="60"/>
+    <circle cx="155" cy="120" r="60"/>
+  </g>
+  <circle cx="285" cy="250" r="74" fill="#cffe18"/>
+  <g fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+    <text x="285" y="60"><tspan x="285">Capacity of</tspan><tspan x="285" dy="18">family</tspan></text>
+    <text x="415" y="104"><tspan x="415">Capable &amp;</tspan><tspan x="415" dy="18">coordinated</tspan><tspan x="415" dy="18">services</tspan></text>
+    <text x="469" y="224"><tspan x="469">Links between</tspan><tspan x="469" dy="18">national</tspan><tspan x="469" dy="18">systems &amp;</tspan><tspan x="469" dy="18">communities</tspan></text>
+    <text x="415" y="345" font-size="14"><tspan x="415">Child and</tspan><tspan x="415" dy="17">community-led</tspan><tspan x="415" dy="17">prevention and</tspan><tspan x="415" dy="17">response</tspan></text>
+    <text x="285" y="428"><tspan x="285">Policy &amp;</tspan><tspan x="285" dy="18">legislation</tspan></text>
+    <text x="155" y="374"><tspan x="155">Data &amp;</tspan><tspan x="155" dy="18">evidence</tspan></text>
+    <text x="101" y="224"><tspan x="101">Mobilising</tspan><tspan x="101" dy="18">adequate</tspan><tspan x="101" dy="18">resourcing</tspan></text>
+    <text x="155" y="114"><tspan x="155">Social norms</tspan><tspan x="155" dy="18">&amp; practices</tspan></text>
+  </g>
+  <text x="285" y="233" fill="#176d39" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle"><tspan x="285">Outcomes</tspan><tspan x="285" dy="22">for</tspan><tspan x="285" dy="22">children</tspan></text>
+</svg>

@@ -1,7 +1,7 @@
 .hero{position:relative;isolation:isolate;min-height:calc(100svh - 88px);overflow:hidden;background:var(--dark);color:#fff}
 .heroShape{position:absolute;z-index:-1;left:-11%;top:-8%;width:min(68%,960px);height:116%;border-radius:0 50% 50% 0;background:var(--green)}
 .heroInner{display:flex;align-items:center;justify-content:flex-end;width:min(100% - 2.5rem,1280px);min-height:calc(100svh - 88px);margin:auto}
-.hero h1{margin:0;text-align:right;font-size:clamp(4.5rem,9vw,9rem);line-height:.95}
+.hero h1{margin:0;text-align:right;font-family:var(--font-block-hero),var(--font-sans),sans-serif;font-size:clamp(4.5rem,9vw,9rem);line-height:.95}
 .hero h1 span{display:block}
 .hero h1 span+span{margin-top:.25em;color:var(--lime)}
 .formSection{padding:clamp(3rem,5vw,5rem) 0;background:var(--cream)}
@@ -51,7 +51,7 @@
 .faqList summary:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 .faqList p{margin:0;padding:0 4rem 1.5rem 0;line-height:1.5}
 .faqCopy{text-align:center}
-.faqCopy h2{font-size:clamp(2.5rem,5vw,5rem);line-height:.95}
+.faqCopy h2{font-size:clamp(2.5rem,5vw,5rem);line-height:1.15}
 .faqCopy p{max-width:460px;margin:1.5rem auto 0;font-size:clamp(1.2rem,1.7vw,1.5rem);font-weight:600;line-height:1.25}
 @media(max-width:800px){.heroShape{left:-25%;width:75%}.formLayout,.faqLayout{grid-template-columns:1fr}.faqCopy{grid-row:1}.detailsCard{max-width:none}.feedbackGrid{grid-template-columns:1fr}}
 @media(max-width:600px){.hero,.heroInner{min-height:calc(100svh - 72px)}.heroShape{left:-55%;width:105%}.hero h1{font-size:clamp(3.5rem,13vw,5rem)}.fieldGrid,.detailsGrid{grid-template-columns:1fr}.faqCopy h2{font-size:clamp(2.5rem,10vw,4rem)}}
