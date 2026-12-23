@@ -38,9 +38,9 @@ function ContactBand(){
 function VisionSection(){return <Section id="home-vision" tone="lime"><div className="split vision-layout"><div className="vision-copy"><h2>Our vision</h2><p className="vision-lead">A world without poverty where all children and young people can say:</p><ul className="vision-outcomes"><li>I am safe</li><li>I am educated</li><li>I contribute</li><li>I have a future</li></ul></div><Picture image={visionPlaceholder} className="section-photo vision-photo"/></div></Section>}
 export function Home(){return <><Hero title={<><span>ChildFund</span><span className="home-hero-cambodia">Cambodia</span></>} image={c.images.home} featured home/><Section><div className="reading intro">{c.intro.map((p,i)=><p key={i}>{p}</p>)}</div></Section><VisionSection/><Section id="home-mission" tone="green"><div className="split mission-layout"><Picture image={c.images.mission} className="section-photo"/><div className="mission-copy"><h2>Our mission</h2><p>We partner to create community and systems change which enables vulnerable children and young people, in all their diversity, to assert and realise their rights.</p></div></div></Section><Section id="home-values"><ValuesSelector values={c.values} image={c.images.values}/></Section><Section tone="green"><div className="section-heading"><h2>Stories of Change</h2><Link className="pill" href="/stories">All stories →</Link></div><StoryCards limit={3}/></Section><SupportersSection/><Section id="home-donors" tone="white"><h2>Our donors</h2><LogoGrid items={c.donors}/></Section><ContactBand/></>}
 const provinces=['Battambang','Kratie','Prey Veng','Pursat','Kampong Thom','Kampong Cham','Kampong Chhnang','Kandal','Takeo','Sihanoukville','Ratanakiri','Siem Reap','Stung Treng'];
-export function Impact(){return <><Hero title={<>Where We<span className="hero-title-second">Have Made Impact</span></>} wideTitle/><Section><p className="eyebrow">Across Cambodia</p><h2>Where We Have Made Impact</h2><div className="province-grid">{provinces.map(p=><span key={p}>{p}</span>)}</div></Section><ContactBand/></>}
+export function Impact(){return <><Hero title={<>Where We<span className="hero-title-second"> Have Made Impact</span></>} wideTitle/><Section><p className="eyebrow">Across Cambodia</p><h2>Where We Have Made Impact</h2><div className="province-grid">{provinces.map(p=><span key={p}>{p}</span>)}</div></Section><ContactBand/></>}
 export function Theory(){return <>
-  <Hero title={<>Our Theory<span className="hero-title-second">of Change</span></>}/>
+  <Hero title={<>Our Theory<span className="hero-title-second"> of Change</span></>}/>
   <Section><div className="theory-intro"><h2>Our Theory of Change</h2><p>{c.theory}</p><p>{c.strategy[0]}</p></div><div className="priority-grid theory-priorities">{c.strategy.slice(1).map((p,i)=><article key={p}><span>0{i+1}</span><h3>{p}</h3></article>)}</div></Section>
   <Section id="leadership-team" tone="white"><h2>Our leadership team</h2><div className="team-grid">{c.team.map(t=><article key={t.name}><Picture image={t.photo} className="team-photo"/><h3>{t.name}</h3><p>{t.role}</p></article>)}</div></Section>
   <ContactBand/>
@@ -53,7 +53,7 @@ function LogoGrid({items}:{items:{name:string;logo:Photo;url?:string}[]}){
     </div>;
   })}</div>
 }
-export function Partnerships(){return <><Hero title={<>Our<span className="hero-title-second">Partnership</span></>} wideTitle/><Section id="ngo-partners"><h2>Our NGO Partners</h2><p className="partner-description">{c.partnerIntro}</p><h3>Current partners</h3><LogoGrid items={c.partners.filter(p=>p.group==='current')}/><h3 className="subheading">Past partnerships</h3><LogoGrid items={c.partners.filter(p=>p.group==='past')}/></Section><Section id="government-partners" tone="lime"><h2>Our Government Partners</h2><LogoGrid items={c.government}/></Section><Section id="partner-donors" tone="white"><h2>Our Donors</h2><LogoGrid items={c.donors}/></Section><ContactBand/></>}
+export function Partnerships(){return <><Hero title={<>Our<span className="hero-title-second"> Partnership</span></>} wideTitle/><Section id="ngo-partners"><h2>Our NGO Partners</h2><p className="partner-description">{c.partnerIntro}</p><h3>Current partners</h3><LogoGrid items={c.partners.filter(p=>p.group==='current')}/><h3 className="subheading">Past partnerships</h3><LogoGrid items={c.partners.filter(p=>p.group==='past')}/></Section><Section id="government-partners" tone="lime"><h2>Our Government Partners</h2><LogoGrid items={c.government}/></Section><Section id="partner-donors" tone="white"><h2>Our Donors</h2><LogoGrid items={c.donors}/></Section><ContactBand/></>}
 export function Programmes(){
   return <>
     <Hero title="What We Do" image={c.images.programmes} featured/>
@@ -72,7 +72,7 @@ export function Programmes(){
     <ContactBand/>
   </>;
 }
-export function Stories(){return <><Hero title={<>Stories<span className="hero-title-second">of Change</span></>} wideTitle/><Section id="stories-list"><StoryCards/></Section></>}
+export function Stories(){return <><Hero title={<>Stories<span className="hero-title-second"> of Change</span></>} wideTitle/><Section id="stories-list"><StoryCards/></Section></>}
 export function Story({story}:{story:(typeof c.stories)[number]&{author?:string}}){return <>
   <section className="story-cover-hero"><Picture image={story.image} className="story-cover-image" priority/></section>
   <Section><article className="article story-article">
@@ -86,5 +86,5 @@ export function Story({story}:{story:(typeof c.stories)[number]&{author?:string}
 </>}
 export function Publications(){return <><Hero title="Publications" wideTitle/><Section><h2>Our publications</h2><div className="report-grid">{c.reports.map(r=><a href={r.file} target="_blank" rel="noreferrer" className="report-card" key={r.period}><Picture image={r.cover}/><h3>{r.title} {r.period}</h3><span>Open PDF →</span></a>)}</div></Section></>}
 export function Videos(){return <Section tone="green"><h2>Impact Videos</h2><p>New impact videos will appear here when they are available.</p></Section>}
-export function Involved(){return <><Hero title={<>Get<span className="hero-title-second">Involved</span></>}/><Section><h2>Careers</h2><p>There are no current vacancies. Please check back for future opportunities.</p></Section><Section tone="lime"><h2>Volunteer and Intern</h2><p>There are no current volunteer or internship opportunities. For enquiries, please <Link href="/contact-us">contact us</Link>.</p></Section></>}
+export function Involved(){return <><Hero title={<>Get<span className="hero-title-second"> Involved</span></>}/><Section><h2>Careers</h2><p>There are no current vacancies. Please check back for future opportunities.</p></Section><Section tone="lime"><h2>Volunteer and Intern</h2><p>There are no current volunteer or internship opportunities. For enquiries, please <Link href="/contact-us">contact us</Link>.</p></Section></>}
 export function Contact(){return <><ContactPage/><ContactBand/></>}
