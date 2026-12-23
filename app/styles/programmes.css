@@ -1,0 +1,115 @@
+#education-section>.container,#child-protection>.container {
+  width: min(100% - 2.5rem,1300px);
+}
+
+.programme-copy {
+  display: grid;
+  grid-template-columns: minmax(0,.8fr) minmax(0,1.8fr);
+  gap: clamp(1.5rem,4vw,4rem);
+  align-items: start;
+  width: 100%;
+}
+
+.programme-copy h2 {
+  margin: 0;
+  text-align: left;
+}
+
+.programme-copy-body {
+  min-width: 0;
+}
+
+.programme-copy p {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.05rem,1.4vw,1.2rem);
+  line-height: 1.75;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.programme-copy p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width:900px) {
+  .programme-copy {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
+
+.intro p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+#child-protection-domains {
+  margin-top: clamp(2.5rem,4vw,4rem);
+}
+
+#child-protection-domains .investment-intro {
+  margin: 2.5rem 0 1.5rem;
+  font-size: clamp(1.1rem,1.5vw,1.3rem);
+  line-height: 1.6;
+  text-align: left;
+}
+
+#child-protection-domains .delivery-principles {
+  margin: 2rem 0 0;
+  font-size: clamp(1.1rem,1.5vw,1.3rem);
+  line-height: 1.6;
+}
+
+#child-protection-domains .domains-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+#child-protection-domains .domains-diagram {
+  display: block;
+  width: min(100%,760px);
+  height: auto;
+  margin-inline: auto;
+}
+
+#child-protection-domains .priority-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 1rem;
+  margin: 0;
+}
+
+#child-protection-domains .priority-grid article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: .75rem;
+  min-height: 220px;
+  padding: 1.5rem 1.75rem;
+  background: var(--green);
+}
+
+#child-protection-domains .priority-grid h3,#child-protection-domains .priority-grid p {
+  margin: 0;
+}
+
+#child-protection-domains .priority-grid h3 {
+  line-height: 1.15;
+}
+
+#child-protection-domains .priority-grid p {
+  line-height: 1.5;
+}
+
+@media (max-width:900px) {
+  #child-protection-domains .priority-grid {
+    grid-template-columns: 1fr;
+  }
+  #child-protection-domains .priority-grid article {
+    min-height: 0;
+  }
+}

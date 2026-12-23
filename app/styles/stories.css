@@ -1,0 +1,70 @@
+#programme-stories .story-card {
+  box-shadow: 0 8px 24px rgba(11,61,37,.14);
+}
+
+.story-card .card-body {
+  padding: 1.75rem;
+}
+
+.story-card .meta {
+  margin-bottom: .85rem;
+}
+
+.story-card .card-body h3 {
+  margin-bottom: .85rem;
+  line-height: 1.15;
+}
+
+.story-card .card-body p:not(.meta) {
+  margin-bottom: 1rem;
+  line-height: 1.55;
+}
+
+#stories-list .card-grid {
+  margin-top: 0;
+}
+
+.story-cover-hero {
+  height: clamp(420px,calc(100svh - 88px),900px);
+  overflow: hidden;
+  background: var(--dark);
+}
+
+.story-cover-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.story-article {
+  max-width: 1080px;
+}
+
+.story-article-header {
+  margin-bottom: 2.5rem;
+}
+
+.story-article-header h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.25rem,3.6vw,4.25rem);
+  line-height: 1.1;
+}
+
+.story-article-header .story-byline {
+  margin: 0 0 .65rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.story-article-header .meta {
+  margin: 0;
+}
+
+@media (max-width:700px) {
+  .story-cover-hero {
+    height: clamp(320px,60svh,650px);
+  }
+}

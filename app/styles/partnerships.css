@@ -1,0 +1,19 @@
+#ngo-partners h2 {
+  margin-bottom: 1.5rem;
+}
+
+#ngo-partners .partner-description {
+  max-width: none;
+  margin: 0 0 2.75rem;
+  font-size: clamp(1.05rem,1.4vw,1.2rem);
+  line-height: 1.65;
+}
+
+#ngo-partners .subheading {
+  margin-top: 4rem;
+}
+
+#government-partners {
+  background: var(--green);
+  color: #fff;
+}
