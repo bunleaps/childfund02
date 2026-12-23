@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="226 125 326 264">
+  <!-- Traced from bridge-shape.png: 145 px arch and 20 px lower corner curves. -->
+  <path fill="#fff" d="M 388 127 A 145 145 0 0 1 533 272 V 369 A 20 20 0 0 0 553 389 H 223 A 20 20 0 0 0 243 369 V 272 A 145 145 0 0 1 388 127 Z"/>
+</svg>

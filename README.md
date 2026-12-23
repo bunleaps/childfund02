@@ -21,9 +21,10 @@ Open `http://localhost:3000`. Check the production build with `npm run build` an
 | Shared header, heroes, cards, logo grid and feedback band | `app/components/site/` |
 | Homepage values and supporter interactions | `app/components/home/` |
 | Contact form, feedback mechanism, FAQ and its styles | `app/components/contact/` |
+| Child protection domains diagram | `app/components/programmes/ChildProtectionDomainsDiagram.tsx` |
 | Shared content types and office address | `app/lib/siteContent.ts` |
 | Page and component styling | `app/styles/`, loaded in order by `app/globals.css` |
-| Images, reports and the protection diagram | `public/content/` |
+| Images and reports | `public/content/` |
 
 `app/components/site.ts` only re-exports the page components used by the route.
 The custom backend and API routes have not been built yet, so there is no empty API folder.

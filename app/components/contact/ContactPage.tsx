@@ -1,4 +1,5 @@
 import { officeAddress } from '../../lib/siteContent';
+import Hero from '../site/Hero';
 import styles from './ContactPage.module.css';
 
 type ContactDetail = {
@@ -244,15 +245,7 @@ function FaqSection() {
 export default function ContactPage() {
   return (
     <>
-      <section className={styles.hero} aria-labelledby="contact-title">
-        <div className={styles.heroShape} aria-hidden="true" />
-        <div className={styles.heroInner}>
-          <h1 id="contact-title">
-            <span>Contact</span>
-            <span>Us</span>
-          </h1>
-        </div>
-      </section>
+      <Hero title={<>Contact<span className="hero-title-second"> Us</span></>} />
 
       <section className={styles.formSection}>
         <div className={styles.formLayout}>

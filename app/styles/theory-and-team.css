@@ -42,8 +42,11 @@
 
 .theory-priorities h3 {
   margin: 0;
-  font-size: clamp(1.3rem,1.8vw,1.8rem);
-  line-height: 1.1;
+  font-family: var(--font-sans),Arial,sans-serif;
+  font-size: clamp(1.2rem,1.6vw,1.5rem);
+  font-weight: 400;
+  line-height: 1.25;
+  text-transform: uppercase;
 }
 
 #leadership-team {

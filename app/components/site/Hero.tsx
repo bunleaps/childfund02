@@ -37,15 +37,8 @@ export default function Hero({
         </div>
 
         {image &&
-          (home ? (
-            <div className="home-bridge">
-              <svg aria-hidden="true" width="0" height="0" focusable="false">
-                <defs>
-                  <clipPath id="home-bridge-shape" clipPathUnits="objectBoundingBox">
-                    <path d="M .5 0 C .743 0 .94 .134 .94 .3 L .94 .965 Q .94 1 1 1 L 0 1 Q .06 1 .06 .965 L .06 .3 C .06 .134 .257 0 .5 0 Z" />
-                  </clipPath>
-                </defs>
-              </svg>
+          (home || featured ? (
+            <div className="hero-bridge">
               <Picture image={image} className="hero-photo" priority />
             </div>
           ) : (

@@ -1,49 +1,3 @@
-.hero {
-  position: relative;
-  isolation: isolate;
-  min-height: calc(100svh - 88px);
-  overflow: hidden;
-  background: var(--dark);
-  color: #fff;
-}
-
-.heroShape {
-  position: absolute;
-  z-index: -1;
-  left: -11%;
-  top: -8%;
-  width: min(68%,960px);
-  height: 116%;
-  border-radius: 0 50% 50% 0;
-  background: var(--green);
-}
-
-.heroInner {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  width: min(100% - 2.5rem,1280px);
-  min-height: calc(100svh - 88px);
-  margin: auto;
-}
-
-.hero h1 {
-  margin: 0;
-  text-align: right;
-  font-family: var(--font-block-hero),var(--font-sans),sans-serif;
-  font-size: clamp(4.5rem,9vw,9rem);
-  line-height: .95;
-}
-
-.hero h1 span {
-  display: block;
-}
-
-.hero h1 span+span {
-  margin-top: .25em;
-  color: var(--lime);
-}
-
 .formSection {
   padding: clamp(3rem,5vw,5rem) 0;
   background: var(--cream);
@@ -51,7 +5,7 @@
 
 .formLayout {
   display: grid;
-  grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr);
+  grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr);
   gap: clamp(2rem,4vw,4rem);
   align-items: start;
   width: min(100% - 2.5rem,1280px);
@@ -64,7 +18,6 @@
 }
 
 .contactInfo>p {
-  max-width: 420px;
   margin-bottom: 2rem;
   font-size: 1.2rem;
   font-weight: 600;
@@ -368,12 +321,14 @@
   line-height: 1.25;
 }
 
-@media (max-width:800px) {
-  .heroShape {
-    left: -25%;
-    width: 75%;
+@media (max-width:1000px) {
+  .formLayout {
+    grid-template-columns: 1fr;
   }
-  .formLayout,.faqLayout {
+}
+
+@media (max-width:800px) {
+  .faqLayout {
     grid-template-columns: 1fr;
   }
   .faqCopy {
@@ -388,16 +343,6 @@
 }
 
 @media (max-width:600px) {
-  .hero,.heroInner {
-    min-height: calc(100svh - 72px);
-  }
-  .heroShape {
-    left: -55%;
-    width: 105%;
-  }
-  .hero h1 {
-    font-size: clamp(3.5rem,13vw,5rem);
-  }
   .fieldGrid,.detailsGrid {
     grid-template-columns: 1fr;
   }

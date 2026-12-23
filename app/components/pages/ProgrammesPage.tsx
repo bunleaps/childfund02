@@ -1,5 +1,5 @@
-import Image from 'next/image';
 import { content } from '../../lib/siteContent';
+import ChildProtectionDomainsDiagram from '../programmes/ChildProtectionDomainsDiagram';
 import ContactBand from '../site/ContactBand';
 import Hero from '../site/Hero';
 import Section from '../site/Section';
@@ -27,13 +27,7 @@ function ChildProtectionDomains() {
   return (
     <div id="child-protection-domains">
       <div className="domains-layout">
-        <Image
-          src="/content/child-protection-domains.svg"
-          alt={`Eight domains of child protection systems surrounding outcomes for children: ${content.protectionDomains.join(', ')}`}
-          width={570}
-          height={500}
-          className="domains-diagram"
-        />
+        <ChildProtectionDomainsDiagram />
         <p className="investment-intro">{content.protection[5]}</p>
         <div className="priority-grid">
           {content.protection.slice(6, 9).map((item, index) => {

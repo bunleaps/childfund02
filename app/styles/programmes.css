@@ -76,6 +76,24 @@
   margin-inline: auto;
 }
 
+.domains-diagram-labels,
+.domains-diagram-center {
+  font-family: var(--font-sans),Arial,sans-serif;
+  font-weight: 400;
+}
+
+.domains-diagram-labels {
+  font-size: 15.5px;
+}
+
+.domains-diagram-label-small {
+  font-size: 14px;
+}
+
+.domains-diagram-center {
+  font-size: 19px;
+}
+
 #child-protection-domains .priority-grid {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
@@ -98,7 +116,7 @@
 }
 
 #child-protection-domains .priority-grid h3 {
-  line-height: 1.15;
+  line-height: 1.55;
 }
 
 #child-protection-domains .priority-grid p {
