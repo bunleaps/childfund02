@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useState } from 'react';
 import type { Photo } from '../../lib/siteContent';
 
-type Value = { title: string; items: string[] };
+type Value = { title: string; items: string[]; image?: Photo };
 
 export default function ValuesSelector({
   values,
@@ -33,6 +33,7 @@ export default function ValuesSelector({
       <div className="values-carousel" role="group" aria-label="Our values">
         {values.map((value, index) => {
           const isActive = active === index;
+          const slideImage = value.image ?? image;
           const midpoint = Math.ceil(value.items.length / 2);
           const columns = [value.items.slice(0, midpoint), value.items.slice(midpoint)];
 
@@ -44,10 +45,10 @@ export default function ValuesSelector({
               {isActive && (
                 <>
                   <Image
-                    src={image.src}
-                    alt={image.alt}
-                    width={image.width}
-                    height={image.height}
+                    src={slideImage.src}
+                    alt={slideImage.alt}
+                    width={slideImage.width}
+                    height={slideImage.height}
                     className="value-feature-image"
                   />
                   <div className="value-feature-shade" />

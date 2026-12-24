@@ -47,6 +47,12 @@
   "values": [
     {
       "title": "Respect",
+      "image": {
+        "src": "/content/values-children-washing-hands.webp",
+        "alt": "Three children washing their hands together at an outdoor school tap",
+        "width": 1800,
+        "height": 1200
+      },
       "items": [
         "We champion the rights of children",
         "We listen to and care about people",
@@ -67,6 +73,12 @@
     },
     {
       "title": "Collaboration",
+      "image": {
+        "src": "/content/values-hands-under-water.webp",
+        "alt": "Children washing their hands together under running water",
+        "width": 1800,
+        "height": 1286
+      },
       "items": [
         "We work with children and as active participants in their own development",
         "We committed to vulnerable people and community",
@@ -88,6 +100,12 @@
     },
     {
       "title": "Change",
+      "image": {
+        "src": "/content/values-hands-at-tap.webp",
+        "alt": "Children washing their hands at a blue water tap",
+        "width": 1800,
+        "height": 1350
+      },
       "items": [
         "We are curious, courageous and not afraid to fail",
         "We explore new ideas",
