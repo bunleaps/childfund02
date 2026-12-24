@@ -5,6 +5,7 @@ export const content = data;
 export type Photo = {
   src: string;
   alt: string;
+  caption?: string;
   width: number;
   height: number;
 };

@@ -265,24 +265,12 @@
   margin-bottom: 1rem;
 }
 
-.province-grid {
-  display: grid;
-  grid-template-columns: repeat(4,1fr);
-  gap: 1rem;
-  margin-top: 2.5rem;
-}
-
-.province-grid span,.priority-grid article {
+.priority-grid article {
   background: var(--dark);
   color: #fff;
   padding: 1.4rem;
   border-radius: 16px;
   font-weight: 800;
-}
-
-.province-grid span {
-  min-width: 0;
-  overflow-wrap: anywhere;
 }
 
 .priority-grid {
@@ -392,15 +380,6 @@
 .article .lead {
   font-size: 1.35rem;
   font-weight: 700;
-}
-
-.article-image {
-  width: 100%;
-  height: auto;
-  max-height: 550px;
-  object-fit: contain;
-  margin: 1.5rem 0;
-  border-radius: 16px;
 }
 
 .report-grid {
@@ -578,9 +557,6 @@
   }
   .card-grid,.priority-grid,.report-grid {
     grid-template-columns: 1fr;
-  }
-  .province-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
   }
   .team-grid {
     grid-template-columns: repeat(2,1fr);

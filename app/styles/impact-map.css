@@ -1,0 +1,62 @@
+.impact-map {
+  margin: 2.5rem 0 0;
+}
+
+.impact-map-graphic {
+  display: block;
+  width: min(100%, 680px);
+  height: auto;
+  margin-inline: auto;
+}
+
+.impact-map-graphic path {
+  stroke: var(--cream);
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.impact-map-other {
+  fill: #cbded0;
+}
+
+.impact-map-highlight {
+  fill: var(--green);
+}
+
+.impact-map-caption {
+  margin-top: 1.5rem;
+}
+
+.impact-map-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+}
+
+.impact-map-legend span {
+  width: 1rem;
+  height: 1rem;
+  background: var(--green);
+  border-radius: .25rem;
+}
+
+.impact-province-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .6rem;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.impact-province-list li {
+  padding: .35rem .8rem;
+  border: 1px solid #b8d0c0;
+  border-radius: 999px;
+  font-size: .92rem;
+}
