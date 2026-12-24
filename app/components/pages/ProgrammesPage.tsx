@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { content } from '../../lib/siteContent';
 import ChildProtectionDomainsDiagram from '../programmes/ChildProtectionDomainsDiagram';
 import ContactBand from '../site/ContactBand';
@@ -8,7 +9,7 @@ function ProgrammeCopy({
   title,
   paragraphs,
 }: {
-  title: string;
+  title: ReactNode;
   paragraphs: string[];
 }) {
   return (
@@ -49,7 +50,11 @@ function ChildProtectionDomains() {
 export default function Programmes() {
   return (
     <>
-      <Hero title="What We Do" image={content.images.programmes} featured />
+      <Hero
+        title={<>What We<span className="hero-title-second">Do</span></>}
+        image={content.images.programmes}
+        featured
+      />
 
       <Section id="education-section">
         <ProgrammeCopy title="Education" paragraphs={content.education} />
@@ -57,7 +62,7 @@ export default function Programmes() {
 
       <Section id="child-protection" tone="green">
         <ProgrammeCopy
-          title="Child Protection"
+          title={<>Child<br />Protection</>}
           paragraphs={content.protection.slice(0, 5)}
         />
         <ChildProtectionDomains />
