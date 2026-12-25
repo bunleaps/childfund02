@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { notFound, redirect } from 'next/navigation';
+import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import {
   SiteShell,
@@ -28,10 +28,20 @@ const titles: Record<string, string> = {
   stories: 'Stories of Change',
   'media-press-release': 'Making Impact',
   'media-press-release/publications': 'Publications',
+  'media-press-release/publications/annual-reports': 'Publications',
   'impact-videos': 'Impact Videos',
   opportunity: 'Get Involved',
   'contact-us': 'Contact Us',
 };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return [
+    ...Object.keys(titles).map((path) => ({ slug: path ? path.split('/') : [] })),
+    ...content.stories.map((story) => ({ slug: ['stories', story.slug] })),
+  ];
+}
 
 function routePath(parts?: string[]) {
   return (parts || []).join('/');
@@ -70,9 +80,9 @@ export default async function Page({ params }: PageProps) {
         <Videos />
       </>
     );
-  } else if (key === 'media-press-release/publications') child = <Publications />;
-  else if (key === 'media-press-release/publications/annual-reports') {
-    redirect('/media-press-release/publications');
+  } else if (key === 'media-press-release/publications' ||
+             key === 'media-press-release/publications/annual-reports') {
+    child = <Publications />;
   } else if (key === 'impact-videos') child = <Videos />;
   else if (key === 'opportunity') child = <Involved />;
   else if (key === 'contact-us') child = <Contact />;
