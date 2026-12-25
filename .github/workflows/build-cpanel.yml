@@ -1,0 +1,33 @@
+name: Build for cPanel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Build production site
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
+      - name: Package production build
+        run: tar -czf childfund-next-build.tar.gz --exclude='.next/cache' .next
+      - uses: actions/upload-artifact@v4
+        with:
+          name: childfund-next-build
+          path: childfund-next-build.tar.gz
+          if-no-files-found: error
+          retention-days: 7
