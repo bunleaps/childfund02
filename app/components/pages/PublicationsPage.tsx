@@ -8,7 +8,7 @@ export default function Publications() {
     <>
       <Hero title="Publications" wideTitle />
       <Section>
-        <h2>Our publications</h2>
+        <h2>Annual reports</h2>
         <div className="report-grid">
           {content.reports.map((report) => (
             <a

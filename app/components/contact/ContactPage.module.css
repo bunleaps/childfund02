@@ -53,6 +53,10 @@
   display: block;
 }
 
+.workingHours {
+  white-space: pre-line;
+}
+
 .detailsGrid strong {
   margin-bottom: .25rem;
 }

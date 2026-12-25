@@ -28,7 +28,7 @@ const details: ContactDetail[] = [
   {
     icon: 'hours',
     label: 'Working Hours',
-    value: 'Monday - Friday 7:30AM - 12:00AM, 1:30PM - 17:00PM',
+    value: 'Monday - Friday\n07:30 - 12:00\n13:30 - 17:00',
   },
 ];
 
@@ -91,7 +91,9 @@ function ContactDetails() {
               <DetailIcon name={detail.icon} />
               <span>
                 <strong>{detail.label}</strong>
-                <span>{detail.value}</span>
+                <span className={detail.icon === 'hours' ? styles.workingHours : undefined}>
+                  {detail.value}
+                </span>
               </span>
             </>
           );
